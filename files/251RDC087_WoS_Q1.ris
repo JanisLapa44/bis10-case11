@@ -1,0 +1,2169 @@
+﻿TY  - JOUR
+AU  - Yamaguchi, M
+TI  - Noisy regulatory updating and persistent fragmentation in crypto-asset anti-money laundering
+T2  - INTERNATIONAL REVIEW OF FINANCIAL ANALYSIS
+LA  - English
+KW  - Crypto-assets
+KW  - Anti-money laundering
+KW  - Regulatory implementation
+KW  - Noisy signals
+KW  - Virtual asset service providers
+KW  - Persistent fragmentation
+AB  - This paper develops a stylized dynamic model of crypto-asset anti-money-laundering implementation in which regulators update implementation intensity using noisy local signals, virtual asset service providers adjust compliance, and illicit activity relocates across jurisdictions. Long-horizon Monte Carlo analysis over 2000 periods shows that post-transient dispersion in implementation intensity and illicit-activity allocation does not trend toward zero. Mechanism-ablation counterfactuals separate the sources of this dispersion. A deterministic homogeneous benchmark converges to zero fragmentation; permanent jurisdictional heterogeneity and signal noise each generate positive dispersion; and endogenous relocation lowers implementation dispersion but raises illicit-activity concentration relative to a no-feedback counterfactual. Sensitivity analysis yields the same directional relocation pattern over the parameter range considered. The paper calls this finite-horizon distributional pattern persistent stochastic fragmentation. The term does not imply deterministic lock-in, equilibrium multiplicity, a formally established stationary distribution, or welfare-defined policy failure. The results suggest evaluating crypto-asset anti-money-laundering implementation through the cross-jurisdictional distribution of implementation and illicit activity as well as formal adoption and average implementation levels.
+AD  - Yamagata Univ, Fac Humanities & Social Sci, 1-4-12 Kojirakawa-machi, Yamagata 9908560, JapanC3  - Yamagata UniversityPU  - ELSEVIER SCIENCE INC
+PI  - NEW YORK
+PA  -  101 Park Avenue, 24th Floor, NEW YORK, NY, UNITED STATES
+SN  - 1057-5219
+SN  - 1873-8079
+J9  - INT REV FINANC ANAL
+JI  - Int. Rev. Financ. Anal.
+DA  - NOV
+PY  - 2026
+VL  - 119
+C7  - 105475
+DO  - 10.1016/j.irfa.2026.105475
+C6  - OCT 2026
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001919197700001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  11
+ER  -
+
+TY  - JOUR
+AU  - Arnone, G
+TI  - Regulating the Crypto-Laundering Chain: A Comparative Study of Scam Compounds and Money Mule Mechanisms Within Criminal Networks
+T2  - RISKS
+LA  - English
+KW  - scam compounds
+KW  - money mules
+KW  - cryptocurrencies
+KW  - money laundering
+KW  - organised crime networks
+KW  - anti-money laundering
+KW  - TIME
+AB  - This paper examines how scam compounds, money mules and crypto-assets operate as interdependent elements of contemporary money-laundering chains. It assesses whether existing anti-money laundering (AML) and crypto-asset regulatory frameworks are capable of disrupting these chains holistically, rather than addressing individual components in isolation, with particular reference to scam-compound activity in Southeast Asia. The study adopts a qualitative comparative case-study methodology grounded in legal and regulatory analysis. Four empirically grounded cases are examined: two Southeast Asian scam-compound enforcement cases (Cambodia and Myanmar) and two European crypto-asset seizure cases (Ireland and Italy). Judicial decisions, enforcement actions and regulatory instruments are analysed through a chain-based analytical framework aligned with Financial Action Task Force (FATF) standards, the EU Markets in Crypto-Assets Regulation (MiCA) and the Anti-Money Laundering Authority (AMLA) framework. The analysis reveals a structural divergence in enforcement strategies: Southeast Asian responses increasingly prioritise network- and infrastructure-level disruption of scam compounds, whereas European approaches remain largely centred on post-offence crypto-asset seizure through traditional proceeds-of-crime mechanisms. Across all jurisdictions, money mules emerge as a critical yet systematically under-regulated intermediary layer enabling the resilience of crypto-laundering operations. The paper advances existing AML typologies by conceptualising scam compounds, money mules and crypto-assets as interconnected components of a single crypto-laundering chain. This chain-based perspective offers a novel analytical and regulatory lens for understanding organised crypto-enabled fraud. The study is based on a qualitative, case-based design and does not aim for statistical generalisation. However, the analytical framework developed is transferable to other jurisdictions experiencing similar scam-compound and crypto-laundering dynamics. The findings suggest that effective AML enforcement requires coordinated intervention across multiple nodes of the laundering chain, including scam compound infrastructure and money mule networks, alongside traditional asset-seizure mechanisms and CASP supervision. By highlighting the structural links between scam compounds, coercive labour and crypto-laundering mechanisms, the paper underscores the broader social harms of crypto-enabled fraud and the need for integrated regulatory responses that address both financial crime and human exploitation.
+AD  - Univ Palermo, Dipartimento Sci Polit & Relaz Int DEMS, I-90133 Palermo, ItalyC3  - University of PalermoFU  - Italian Ministerial grant [PRIN 2022 PNRR]
+FX  - This paper has been supported by the Italian Ministerial grant PRIN 2022 PNRR "Follow the money: criptocurrencies and criminal organizations" (cod. U-GOV PRJ-1546-CUP: B53D23026310001).
+PU  - MDPI
+PI  - BASEL
+PA  - MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN  - 2227-9091
+J9  - RISKS
+JI  - Risks
+DA  - APR 21
+PY  - 2026
+VL  - 14
+IS  - 4
+C7  - 96
+DO  - 10.3390/risks14040096
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001750607200001
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  2
+Cited Reference Count:  91
+ER  -
+
+TY  - JOUR
+AU  - Cortellese, F
+AU  - Mora-Ruano, R
+AU  - Salas-Suárez, A
+TI  - Money Laundering in Crypto-Asset Environments: A Systematic Literature Review
+T2  - INTERNATIONAL JOURNAL OF FINANCIAL STUDIES
+LA  - English
+KW  - anti-money laundering
+KW  - crypto-assets
+KW  - systematic literature review
+KW  - decentralised finance
+KW  - blockchain analytics
+KW  - illicit transactions
+AB  - This article provides a systematic literature review of recent research on money laundering in crypto-asset environments, focusing on the main operational challenges and technical solutions proposed. Following PRISMA 2020 guidelines, the review draws on searches in Web of Science, Scopus and Google Scholar, which identified 680 records and led, after screening and the application of inclusion and exclusion criteria, to a final sample of 58 academic studies published between 2020 and 2025. The review identifies four core challenges in blockchain-based anti-money laundering: pseudonymity, label scarcity and class imbalance, structural and computational complexity, and cross-blockchain data fragmentation. In response, the literature proposes several detection approaches, particularly feature-based and graph-based models, focusing on transactions, addresses, mixers and service providers. The findings show that, although these methods improve the detection of suspicious activity, important limitations remain regarding real-world identity attribution, reliable AML-specific ground-truth labels, scalability, operational validation and cross-chain flow reconstruction. The article contributes an analytical framework that links structural AML challenges with methodological responses, supporting clearer comparison of models and identifying priorities for future research. It also highlights the need for multidisciplinary collaboration across data science, finance, regulation, economics and forensic investigation.
+AD  - Univ Autonoma Madrid, Fac Econ & Business Studies, Dept Econ & Publ Finance, Madrid 28049, SpainAD  - Univ Autonoma Madrid, Res Grp Univ & Prevent Money Laundering UAM, Code 657, Madrid 28049, SpainAD  - Univ Autonoma Madrid, Spanish Assoc Payment Inst, Aula UAM AENPA Antimoney Laundering, Madrid 28049, SpainC3  - Autonomous University of MadridC3  - Autonomous University of MadridC3  - Autonomous University of MadridFU  - Aula UAM-AENPA for Anti-Money Laundering, Universidad Autnoma de Madrid-Spanish Association of Payment Institutions, 28049 Madrid, Spain
+FX  - The APC was funded by Aula UAM-AENPA for Anti-Money Laundering, Universidad Autonoma de Madrid-Spanish Association of Payment Institutions, 28049 Madrid, Spain.
+PU  - MDPI
+PI  - BASEL
+PA  - MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN  - 2227-7072
+J9  - INT J FINANC STUD
+JI  - Int. J. Financ. Stud.
+DA  - JUL 16
+PY  - 2026
+VL  - 14
+IS  - 7
+C7  - 188
+DO  - 10.3390/ijfs14070188
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001831996900001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  1
+Cited Reference Count:  71
+ER  -
+
+TY  - JOUR
+AU  - Minto, A
+TI  - Banks' internal governance obligations vis-à-vis money laundering risks emerging from the new technology-enabled means to transfer funds or value ("crypto assets")
+T2  - JOURNAL OF MONEY LAUNDERING CONTROL
+LA  - English
+KW  - EU Anti-Money Laundering Legislation
+KW  - Money laundering risk
+KW  - Internal governance
+KW  - Crypto assets
+KW  - AML policy
+AB  - PurposeThe new technology-enabled means to transfer funds or value via crypto assets have prompted regulators and supervisors to question the effectiveness of the anti-money laundering (AML) regulatory framework. This paper aims to examine the recent developments of the EU AML legislation - leading up to the 2021 AML package - focusing in particular on the banks' internal governance obligations.Design/methodology/approachThe analysis is based on the legal dogmatic methodology and is therefore conducted thanks to a critical exam of the current and upcoming EU policy and legislation, taking into account the relevant literature and case-law.FindingsThe recent regulatory developments, culminating in the AML regulation, are strengthening the causal links between ML risk assessment-ML risk exposure-ML risk management, via internal governance procedures. One of the major AML regulatory strategies to react to the new challenges brought up by crypto assets amounts to a stricter and more demanding AML risk management regime imposed on banks.Originality/valueThe originality of this article lies in the analysis of the causal connection between money laundering risk identification and internal governance obligations. In particular, this article examines how the risk assessment will be shaping the organizational procedures, processes and internal functions necessary to manage the money laundering risks.
+AD  - Ca Foscari Univ Venice, Dept Econ, Venice, ItalyAD  - Univ Stavanger, UiS Sch Business & Law, Stavanger, NorwayC3  - Universita Ca Foscari VeneziaC3  - Universitetet i StavangerFU  - Italian Ministry of University and Research [2022 Y4MCWZ, CUP: H53D23011450006]
+FX  - This research was financed by 2022 PRIN PNRR research funding granted by the Italian Ministry of University and Research, project code: 2022 Y4MCWZ, CUP: H53D23011450006, title "Legal uncertainties surrounding financial innovation and their consequences on the effectiveness of Anti-Money Laundering policies: coordinating EU reforms with the Italian regulatory and supervisory frameworks".
+PU  - EMERALD GROUP PUBLISHING LTD
+PI  - Leeds
+PA  - Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE, ENGLAND
+SN  - 1758-7808
+SN  - 1368-5201
+J9  - J MONEY LAUND CONTRO
+JI  - J. Money Laund. Control
+DA  - AUG 6
+PY  - 2024
+VL  - 27
+IS  - 7
+SP  - 53
+EP  - 69
+DO  - 10.1108/JMLC-04-2024-0068
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001286331300001
+N1  - Times Cited in Web of Science Core Collection:  2
+Total Times Cited:  2
+Cited Reference Count:  33
+ER  -
+
+TY  - JOUR
+AU  - Renda, A
+AU  - Caneppele, S
+TI  - Compliant or not compliant? The challenges of anti-money laundering regulations in crypto assets: the case of Switzerland
+T2  - JOURNAL OF MONEY LAUNDERING CONTROL
+LA  - English
+KW  - Anti-money laundering
+KW  - Cryptocurrency
+KW  - Crypto assets
+KW  - Blockchain
+AB  - PurposeCriminals have quickly discovered the advantage of crypto assets, with its pseudo-anonymity, untraceability and the ability to freely exchange crypto assets across borders, which makes it an ideal tool for money laundering activities. Switzerland has a technology-neutral framework, and crypto assets are regulated by the existing anti-money laundering (AML) legislation. The purpose of this paper is to gain insights into the industry adoption of measurements to prevent money laundering through crypto assets and if they are compliant with national and international AML regulations. Design/methodology/approachSemi-structured expert interviews were conducted with participants having expertise in compliance, AML and crypto assets with focus on Switzerland. The interviews were analyzed using the thematic analysis. FindingsThe experts have a general consensus that Switzerland is a pioneer when it comes to regulating crypto assets. It is perceived that legislations are released without industry consultation and that AML processes for fiat transactions also work for crypto assets, which is not the case. The results show that the industry wants a consortium to fight money laundering in crypto assets in Switzerland. The current measures to identify money laundering are not optimal, yet, it is the best solution and according to national and international regulations the businesses are perceived to be compliant. Originality/valueThis paper offers new insights on the challenges of AML regulations in crypto assets, given the limited information available. It also provides good practice examples for addressing these challenges, benefiting policymakers, regulators and practitioners in the crypto asset ecosystem.
+AD  - Univ Lausanne, Inst Criminol & Criminal Law, Lausanne, SwitzerlandC3  - University of LausannePU  - EMERALD GROUP PUBLISHING LTD
+PI  - Leeds
+PA  - Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE, ENGLAND
+SN  - 1758-7808
+SN  - 1368-5201
+J9  - J MONEY LAUND CONTRO
+JI  - J. Money Laund. Control
+DA  - JAN 23
+PY  - 2024
+VL  - 27
+IS  - 2
+SP  - 363
+EP  - 382
+DO  - 10.1108/JMLC-04-2023-0078
+C6  - JUL 2023
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001033124400001
+N1  - Times Cited in Web of Science Core Collection:  4
+Total Times Cited:  5
+Cited Reference Count:  71
+ER  -
+
+TY  - BOOK
+AU  - Pocher, N
+ED  - Lee, J
+ED  - Darbellay, A
+TI  - Traceability of crypto-asset transfers under the new EU AML/ CFT regime: the crypto travel rule between challenges and open issues
+T2  - RESEARCH AGENDA FOR FINANCIAL LAW AND REGULATION
+LA  - English
+AD  - Univ Luxembourg, Interdisciplinary Ctr Secur Reliabil & Trust SnT, Luxembourg, LuxembourgC3  - University of LuxembourgFU  - Alma Mater Studiorum Universita di Bologna [2023]; EU; FNR-PayPal; Luxembourg National Research Fund (FNR) [NCER22/IS/16570468/NCER-FT]
+FX  - Parts of this chapter build upon research originally conducted for the author's doctoral thesis: Nadia Pocher, 'Distributed Ledger Technologies Between Anonymity and Transparency: AML/CFT Regulation of Cryptocurrency Ecosystems in the EU' (PhD Thesis, Katholieke Universiteit Leuven, Alma Mater Studiorum Universita di Bologna 2023). The additional research for this book chapter was funded by the Luxembourg National Research Fund (FNR), grant reference NCER22/IS/16570468/NCER-FT [CryptoReg], as well as by FNR-PayPal, PEARL grant reference 13342933/Gilbert Fridgen. For open access purposes, and in fulfilment of the obligations arising from the grant agreement, the author applied a Creative Commons Attribution 4.0 International (CC BY 4.0) licence to any Author Accepted Manuscript version arising from this submission.
+PU  - EDWARD ELGAR PUBLISHING LTD
+PI  - CHELTENHAM
+PA  - THE LYPIATTS, 15 LANSDOWN RD, CHELTENHAM GL50 2JA, GLOS, ENGLAND
+SN  - 978-1-80392-999-6
+SN  - 978-1-80392-998-9
+J9  - ELGAR RES AGENDAS
+PY  - 2025
+SP  - 197
+EP  - 219
+DO  - 10.4337/9781803929996
+WE  - Book Citation Index – Social Sciences & Humanities (BKCI-SSH)WE  - Book Citation Index – Science (BKCI-S)AN  - WOS:001524111500011
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  65
+ER  -
+
+TY  - JOUR
+AU  - Mosna, A
+AU  - Soana, G
+TI  - NFTs and the virtual yet concrete art of money laundering
+T2  - COMPUTER LAW & SECURITY REVIEW
+LA  - English
+KW  - Non-fungible tokens
+KW  - NFT
+KW  - Anti-money laundering
+KW  - AML
+KW  - Crypto-assets
+KW  - Works of art
+KW  - Art market
+AB  - While much has been said regarding the anti-money laundering treatment of crypto-assets, NFTs seem to have remained on the sidelines of such a debate. Collectible NFTs, however, present a distinct AML risk. Eminently, they mix the risk-factor connected with cryptoassets and fine art. As the first, they are global, pseudonymous, and immaterial. As the second, they have a highly subjective price. In the absence of clear regulation, the risk is for this market to become a criminal haven. The present contribution analyses the relation between collectible NFTs and AML regulation. We pursue our analysis with a view at analyzing the compatibility of NFTs with their two connected categories: crypto-assets and fine art. (c) 2023 Anna Mosna and Giulio Soana. Published by Elsevier Ltd. All rights reserved.
+AD  - Leiden Univ, Steenschuur 25, NL-2311 ES Leiden, NetherlandsAD  - Katholieke Univ Leuven, Herbert Hooverpl 9, B-3000 Leuven, BelgiumAD  - Katholieke Univ Leuven, Herbert Hooverpl 10, B-3000 Leuven, BelgiumAD  - LUISS Guido Carli, Viale Pola 12, I-00198 Rome, ItalyC3  - Leiden UniversityC3  - Leiden University - Excl LUMCC3  - KU LeuvenC3  - KU LeuvenC3  - Luiss Guido Carli UniversityPU  - ELSEVIER ADVANCED TECHNOLOGY
+PI  - OXFORD
+PA  - OXFORD FULFILLMENT CENTRE THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, OXON, ENGLAND
+SN  - 2212-473X
+SN  - 2212-4748
+J9  - COMPUT LAW SECUR REV
+JI  - Comput. Law Secur. Rev.
+DA  - NOV
+PY  - 2023
+VL  - 51
+C7  - 105874
+DO  - 10.1016/j.clsr.2023.105874
+C6  - SEP 2023
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001088355000001
+N1  - Times Cited in Web of Science Core Collection:  14
+Total Times Cited:  19
+Cited Reference Count:  86
+ER  -
+
+TY  - JOUR
+AU  - Karpenko, OA
+AU  - Blokhina, TK
+AU  - Chebukhanova, LV
+TI  - The Initial Coin Offering (ICO) Process: Regulation and Risks
+T2  - JOURNAL OF RISK AND FINANCIAL MANAGEMENT
+LA  - English
+KW  - ICO
+KW  - crypto asset
+KW  - regulation of ICO
+KW  - successful ICO
+KW  - ICO risks
+KW  - White Paper of ICO
+KW  - ICO platforms
+KW  - funding of ICO projects
+AB  - ICOs are very attractive for investors and issuers. ICOs allow funding raising in exchange for cryptographically secure tokens, which are a means of paying for future projects or services. However, there is insignificant regulation of this process all over the world. Some countries have banned crypto assets; others have allowed the free use of tokens but do not give them official status. In this paper, the authors present an overview of the legal regulation of ICOs in different countries, dividing them into three groups: in the first group are the countries with developed legal norms and rules for conducting ICO, they have the subsequent circulation of tokens on their territory; in the second group are the countries that are most friendly to ICOs; the third group of countries has a wait-and-see attitude. The author connect the insufficient law regulation and risks of ICOs in different countries. The types of ICO risks are divided into three main categories: financial, technical, and analytical. The main ways to reduce these risks, depending on their types, are highlighted in this study. They are connected with the improvement of the legal regulation of the publication of a White Paper, the KYC procedure, and the involvement of escrow agents.
+AD  - Peoples Friendship Univ Russia RUDN Univ, Finance & Credit Dept, 6 Miklukho Maklaya St, Moscow 117198, RussiaAD  - Peoples Friendship Univ Russia RUDN Univ, Law Inst, 6 Miklukho Maklaya St, Moscow 117198, RussiaC3  - Peoples Friendship University of RussiaC3  - Peoples Friendship University of RussiaPU  - MDPI
+PI  - BASEL
+PA  - ST ALBAN-ANLAGE 66, CH-4052 BASEL, SWITZERLAND
+SN  - 1911-8066
+SN  - 1911-8074
+J9  - J RISK FINANC MANAG
+JI  - J. Risk Financ. Manag.
+DA  - DEC
+PY  - 2021
+VL  - 14
+IS  - 12
+C7  - 599
+DO  - 10.3390/jrfm14120599
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:000741428900001
+N1  - Times Cited in Web of Science Core Collection:  14
+Total Times Cited:  18
+Cited Reference Count:  14
+ER  -
+
+TY  - JOUR
+AU  - Jozipovic, S
+AU  - Perkusic, M
+AU  - Gadzo, S
+TI  - Tax Compliance in the Era of Cryptocurrencies and CBDCs: The End of the Right to Privacy or No Reason for Concern?
+T2  - EC TAX REVIEW
+LA  - English
+KW  - cryptocurrency
+KW  - crypto-asset
+KW  - AML
+KW  - taxation
+KW  - CBDC
+KW  - digital euro
+KW  - privacy
+KW  - taxpayer rights
+KW  - tax assessment
+KW  - wallet
+KW  - reporting standards
+KW  - BITCOIN
+AB  - The new European regulatory framework for crypto-assets contains strict reporting requirements for EU-based crypto service providers, which will give tax authorities and law enforcement agencies better insights into a significant segment of the cryptoasset space. The article first outlines how this will inevitably lead to the creation of a parallel crypto-asset market focused on offline wallets and peer-to-peer services outside the supervision of EU and national tax authorities. The article then highlights the important role that the so-called Central Bank Digital Currencies (CBDCs) will play in this environment. The differences between CBDCs and crypto-assets are examined from a tax assessment perspective in order to show that true anonymity is considerably less of an issue with (price stable) CBDCs than with (volatile) crypto-assets. The authors argue that a truly anonymous digital euro wallet for small transactions on the consumer side could not only allow the effective monitoring of businesses, but would actually increase tax compliance. If consumers have access to an anonymous cash-equivalent digital means of payment, they will be less likely to use cash or virtual currency. This in turn will cause a significant increase in available transaction data, while simultaneously granting a much better protection of taxpayers' rights to privacy in the EU.
+AD  - Univ Split, Fac Econ, Split, CroatiaAD  - Jean Monnet Chair Business & Finance Law, Split, CroatiaAD  - Univ Split, Fac Econ, Jean Monnet Chair Business & Finance Law, Split, CroatiaAD  - Univ Split, Univ Dept Forens Sci, Split, CroatiaAD  - Dept Forens, Jean Monnet Chair Business & Finance Law, Split, CroatiaAD  - Univ Rijeka, Fac Law, Rijeka, CroatiaC3  - University of SplitC3  - University of SplitC3  - University of SplitC3  - University of RijekaPU  - KLUWER LAW INT
+PI  - ALPHEN AAN DEN RIJN
+PA  - ZUIDPOOLSINGEL 2, PO BOX 316, 2400 AH ALPHEN AAN DEN RIJN, NETHERLANDS
+SN  - 0928-2750
+SN  - 1875-8363
+J9  - EC TAX REV
+JI  - EC Tax Rev.
+DA  - JAN
+PY  - 2022
+VL  - 31
+IS  - 1
+SP  - 16
+EP  - 29
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:000754866100003
+N1  - Times Cited in Web of Science Core Collection:  9
+Total Times Cited:  10
+Cited Reference Count:  23
+ER  -
+
+TY  - JOUR
+AU  - Roussos, M
+TI  - Anti-money laundering in the crypto-market: Will the MiCA Regulation effectively support the European AML/CFT objectives?
+T2  - LAW AND FINANCIAL MARKETS REVIEW
+LA  - English
+KW  - Money laundering
+KW  - AML/CFT
+KW  - crypto-assets
+KW  - cryptocurrency
+KW  - CASPs
+KW  - MiCA Regulation
+KW  - financial regulation
+KW  - VASPs
+KW  - EU
+AB  - Money laundering through crypto-asset trading has been a growing concern, due to the anonymous and borderless nature of the crypto-market. Attempting to connect Anti-Money Laundering and Countering the Financing of Terrorism (AML/CFT) laws with crypto-assets and related services in the European market, in May 2023, the EU Regulation on Markets in Crypto-assets (the MiCA Regulation) was enacted. It aims to regulate crypto-asset trading, support innovation and investor protection in the crypto-industry, while firmly establishing European AML/CFT laws in the crypto-market and its main stakeholders, the Crypto-Asset Service Providers (CASPs). Meanwhile, the 2024 reformed EU AML/CFT legislative package explicitly refers to the crypto-market. However, various fundamental issues may potentially limit its effectiveness, playing an adverse role in the AML/CFT landscape. The exclusion of specific services and crypto-asset elements from the MiCA Regulation scope, combined with the absence of adequate global AML/CFT collaboration mechanisms open the path for money laundering activities.
+AD  - Tilburg Univ, Tilburg Inst Law Technol & Soc TILT, Tilburg Law & Econ Ctr TILEC, Tilburg, NetherlandsC3  - Tilburg UniversityPU  - ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI  - ABINGDON
+PA  - 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN  - 1752-1440
+SN  - 1752-1459
+J9  - LAW FINANC MARK REV
+JI  - Law Financ. Mark. Rev.
+DA  - JAN 2
+PY  - 2026
+VL  - 19
+IS  - 1
+SP  - 1
+EP  - 24
+DO  - 10.1080/17521440.2026.2626875
+C6  - FEB 2026
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001697001600001
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  73
+ER  -
+
+TY  - JOUR
+AU  - Jaffri, AM
+TI  - Regulating crypto assets in the United States: balancing regulatory effectiveness, investor protection, and cross-border challenges
+T2  - CAPITAL MARKETS LAW JOURNAL
+LA  - English
+KW  - Bitcoin
+KW  - Crypto-assets / Digital Assets
+KW  - Blockchain Technology
+KW  - Stablecoins
+AB  - The rapid expansion of crypto-asset markets has exposed fundamental tensions within the United States' financial regulatory framework. Rather than adopting a comprehensive statutory regime, US policymakers have largely relied on legacy securities, commodities, banking, and anti-money laundering laws to govern technologically novel forms of intermediation. This approach has produced meaningful enforcement outcomes, but it has also generated legal uncertainty, uneven investor protection, and persistent opportunities for regulatory arbitrage. This article evaluates US crypto-asset regulation through three lenses central to capital markets law: regulatory effectiveness, investor protection and market integrity, and cross-border risk management. It argues that enforcement-driven perimeter-setting, while indispensable in the early stages of market development, is insufficient to provide durable compliance pathways or market stability. Recent legislative and supervisory developments-most notably the enactment of a federal payment stablecoin framework and ongoing market-structure proposals-signal a shift towards more coherent, activity-based regulation. Nonetheless, significant gaps remain in the regulation of crypto intermediaries, particularly with respect to disclosure, custody, conflicts of interest, and cross-border supervision. The article concludes that a sustainable US approach must move beyond asset classification disputes and instead construct a functional intermediary regime aligned with established capital markets principles of transparency, fair dealing, and resilient market infrastructure.
+AD  - Dept Finance Supply Chain & Transportat, Fargo, ND USAPU  - OXFORD UNIV PRESS
+PI  - OXFORD
+PA  - GREAT CLARENDON ST, OXFORD OX2 6DP, ENGLAND
+SN  - 1750-7219
+SN  - 1750-7227
+J9  - CAP MARK LAW J
+JI  - Cap. Mark. Law J.
+DA  - JUN
+PY  - 2026
+VL  - 21
+IS  - 2
+C7  - kmag015
+DO  - 10.1093/cmlj/kmag015
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001753391400001
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  48
+ER  -
+
+TY  - JOUR
+AU  - Somin, S
+AU  - Altshuler, Y
+AU  - Pentland, A
+TI  - Crypto-asset trading on top of Ethereum Blockchain comprehensive dataset
+T2  - SCIENTIFIC DATA
+LA  - English
+KW  - ECONOMY
+AB  - Blockchain technology, once limited to niche technological communities, has seen widespread global adoption in recent years, with the potential to reshape financial and social systems. Launched in July 2015, the Ethereum blockchain introduced programmable Smart Contracts. This innovation enabled the creation of user-defined crypto-assets adhering to the ERC-20 standard, supporting a wide range of decentralized applications beyond simple value transfer. We present a large-scale, temporally annotated dataset of ERC-20 token transactions recorded on the Ethereum blockchain. Spanning from November 2015 to December 2024, the dataset encapsulates the trading activity of 216,336,529 users trading 1,138,136 unique tokens, offering a detailed view of crypto-market activity over time. Uniquely, it enables the analysis of a financial ecosystem from its inception, providing rare insights into its structural evolution, participant dynamics, and emergent behaviors. As the largest publicly available resource of its kind, it supports research in blockchain analytics, market dynamics and temporal network analysis. The full dataset and accompanying code are released for public use.
+AD  - Bar Ilan Univ, Ramat Gan, IsraelAD  - MIT, Cambridge, MA 02139 USAC3  - Bar Ilan UniversityC3  - Massachusetts Institute of Technology (MIT)FU  - United States Air Force Research Laboratory [FA8750-19-2-1000]
+FX  - Research was sponsored by the United States Air Force Research Laboratory and the Department of the Air Force Artificial Intelligence Accelerator and was accomplished under Cooperative Agreement Number FA8750-19-2-1000. The views and conclusions contained in this document are those of the authors and should not be interpreted as representing the official policies, either expressed or implied, of the Department of the Air Force or the U.S. Government. The U.S. Government is authorized to reproduce and distribute reprints for Government purposes notwithstanding any copyright notation herein.
+PU  - NATURE PORTFOLIO
+PI  - BERLIN
+PA  - HEIDELBERGER PLATZ 3, BERLIN, 14197, GERMANY
+SN  - 2052-4463
+J9  - SCI DATA
+JI  - Sci. Data
+DA  - AUG 12
+PY  - 2025
+VL  - 12
+IS  - 1
+C7  - 1407
+DO  - 10.1038/s41597-025-05662-w
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:001548417700001
+N1  - Times Cited in Web of Science Core Collection:  3
+Total Times Cited:  3
+Cited Reference Count:  43
+ER  -
+
+TY  - JOUR
+AU  - Novazi, Z
+AU  - Sengwane, K
+TI  - Crypto Taxation and Regulatory Convergence: A Comparative Study of the European Union and South Africa
+T2  - INTERTAX
+LA  - English
+KW  - Crypto assets
+KW  - pseudonymity
+KW  - tax administration
+KW  - tax regulation
+KW  - South Africa
+KW  - European Union
+KW  - ANONYMITY
+KW  - ASSETS
+AB  - The rapid growth of cryptoassets has posed significant challenges for tax administrations worldwide, particularly in detecting taxable transactions, verifying valuations, and linking them to identifiable taxpayers. The pseudonymous and at times anonymous design of crypto assets undermines traditional enforcement models that depend on identifiable intermediaries and jurisdictional oversight. This article conducted a comparative analysis of the European Union's (EU's) evolving regulatory framework and considered the lessons that South Africa can draw in strengthening its capacity to administer and enforce crypto taxation. The EU has progressively expanded its approach from the early Anti-Money Laundering Directives (AMLDs) to more integrated instruments, including the Markets in Crypto-Assets Regulation (EU) 2023/1114 (MiCA), the revised Transfer of Funds Regulation (EU) 2023/111 (TFR), and Council Directive (EU) 2023/2226 (DAC8), alongside the Organization for Economic Co-operation and Development (OECD)'s Crypto-Asset Reporting Framework (CARF). Together, these measures demonstrate how prudential oversight, transaction traceability, and tax-transparency obligations can generate verifiable, cross-border data usable for tax assessment and audit. By contrast, South Africa's framework remains fragmented, relying on isolated provisions under the Financial Intelligence Centre Act 38 of 2011 (FICA), the Financial Advisory and Intermediary Services Act 37 of 2002 (FAIS), and recent commitments to implement CARF. The article argued that South Africa must move beyond formal compliance toward a coherent, layered framework that integrates prudential supervision, fiscal data analytics, and cross-border information exchange. Drawing selectively on the EU's trajectory, South Africa can strengthen South African Revenue Service's tax administration, close anonymity gaps, enhance fiscal sovereignty, and promote responsible innovation in its crypto economy.
+AD  - Stellenbosch Univ, Stellenbosch, South AfricaAD  - Univ Groningen, Groningen, NetherlandsAD  - Univ Pretoria, Pretoria, South AfricaC3  - Stellenbosch UniversityC3  - University of GroningenC3  - University of PretoriaPU  - KLUWER LAW INT
+PI  - ALPHEN AAN DEN RIJN
+PA  - ZUIDPOOLSINGEL 2, PO BOX 316, 2400 AH ALPHEN AAN DEN RIJN, NETHERLANDS
+SN  - 0165-2826
+SN  - 1875-8347
+J9  - INTERTAX
+JI  - Intertax
+DA  - MAY
+PY  - 2026
+VL  - 54
+IS  - 5
+SP  - 331
+EP  - 351
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001783244800003
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  88
+ER  -
+
+TY  - JOUR
+AU  - Minto, A
+TI  - Certainties and Uncertainties Surrounding Central Bank Digital Currencies (CBDC) vis-à-vis the EU Anti-Money Laundering Regulatory Framework
+T2  - EUROPEAN COMPANY AND FINANCIAL LAW REVIEW
+LA  - English
+AB  - Technology keeps evolving, offering opportunities to the private sector to develop new products and systems to exchange funds or value (i.e. crypto assets). In the quest to exploit technological advancement and keep up with an increasing digitized financial market, central banks have been exploring the possibility to issue a digital form of the traditional fiat currency (so-called central bank digital currency - "CBDC"). As CBDC projects are progressing and shaping up, a host of legal and regulatory questions arise. This article aims to examine the regulatory implications of CBDCs vis-a-vis the European Anti-Money Laundering (AML) regulatory framework. It explores the recent developments of the European AML regulatory framework spurred by financial innovation and technology, taking into account both the current (i.e. Directive 2018/843/EU ("AMLD4"), as amended by Directive 2015/849/EU ("AMLD5") and upcoming (i.e. Regulation (EU) 2024/1624 - the "AMLR") legislation. It emphasizes the coordination between the EU AML legislation with the new substantive EU regime on crypto assets (the "MiCAR") as well as with the new "payment services package" (the European Commission proposal for a "PSD3" and "PSR"). The analysis delves into the European Commission Proposal for a regulation on the establishment of the Digital Euro, adopting a functional approach that explains the diversified AML treatment of the "offline" (bearer-based) and "online" use (account-based) of the digital euro. In so doing, the article examines the legal characterization of "cash" for AML purposes and the potential consequences for the Digital Euro.
+AD  - Ca Foscari Univ Venice, Law & Regulat Financial Markets, Venice, ItalyAD  - Univ Stavanger, Sch Business & Law, Stavanger, NorwayAD  - Int Univ Monaco, Les Moneghetti, MonacoC3  - Universita Ca Foscari VeneziaC3  - Universitetet i StavangerC3  - OMNES EducationC3  - International University of MonacoFU  - Italian Ministry of University and Research [2022Y4MCWZ, CUP: H53D23011450006]
+FX  - This research has been financed thanks to 2022 PRIN PNRR research funding granted by the Italian Ministry of University and Research, project code: 2022Y4MCWZ,CUP: H53D23011450006, title "Legal uncertainties surrounding financial innovation and their consequences on the effectiveness of Anti-Money Laundering policies: coordinating EU reforms with the Italian regulatory and supervisory frameworks
+PU  - WALTER DE GRUYTER GMBH
+PI  - BERLIN
+PA  - GENTHINER STRASSE 13, D-10785 BERLIN, GERMANY
+SN  - 1613-2548
+SN  - 1613-2556
+J9  - EUR CO FINANC LAW R
+JI  - Eur. Co. Financ. Law Rev.
+DA  - APR 9
+PY  - 2024
+VL  - 21
+IS  - 5-6
+SP  - 671
+EP  - 704
+DO  - 10.1515/ecfr-2024-0020
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001468642000007
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  64
+ER  -
+
+TY  - CPAPER
+AU  - Suzuki, T
+AU  - Naganuma, K
+AU  - Fukuchi, K
+AU  - Ohara, T
+A1  - IEEE
+TI  - Biometric Authentication Service on Smart Contract
+T2  - 2024 IEEE INTERNATIONAL CONFERENCE ON BLOCKCHAIN AND CRYPTOCURRENCY, ICBC 2024
+LA  - English
+CP  - 6th International Conference on Blockchain and Cryptocurrency-ICBC-Annual
+KW  - Blockchain
+KW  - KYC
+KW  - Biometrics
+KW  - Authentication
+AB  - As transactions of monetary value on the public blockchain become more widespread, there is a growing demand that the transactions be verified as legitimate. As a result, it has become mandatory for crypto asset exchanges to perform identity verification. On the other hand, Bitcoin and other public blockchains are easy to start transactions with, and the anonymity of the transactions is a significant value for users. To achieve these conflicting requirements at a certain level, we developed a method to manage information generated from a user's biometric information with smart contract and link transactions on the blockchain to real people. This mechanism makes it relatively easy for the user to claim their identity while the operator can control the degree of identity verification.
+AD  - Hitachi Amer Ltd, Santa Clara, CA 95054 USAC3  - Hitachi LimitedPU  - IEEE
+PI  - NEW YORK
+PA  - 345 E 47TH ST, NEW YORK, NY 10017 USA
+SN  - 2832-8892
+SN  - 979-8-3503-1674-2
+SN  - 979-8-3503-1675-9
+J9  - Confer Block Crypto
+PY  - 2024
+SP  - 5
+EP  - 6
+DO  - 10.1109/ICBC59979.2024.10634408
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:001502281800029
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  8
+ER  -
+
+TY  - JOUR
+AU  - Wronka, C
+TI  - Anti-money laundering regimes: a comparison between Germany, Switzerland and the UK with a focus on the crypto business
+T2  - JOURNAL OF MONEY LAUNDERING CONTROL
+LA  - English
+KW  - Financial regulation
+KW  - Cryptocurrencies
+KW  - Anti-money laundering laws
+KW  - Germany
+KW  - Switzerland
+KW  - The UK
+AB  - Purpose This paper aims to examine the framework for the regulation of crypto assets in Germany, the UK and Switzerland focusing on anti-money laundering (AML) laws. It comprehensively addresses the risks of crypto assets and the benefits along with the changes made to the existing laws to regulate cryptocurrency. Design/methodology/approach Qualitative data was analyzed to collect information for the case study and to challenge/examine the existing data and statistics. Findings The findings suggested that the AML laws are additionally modified to include the cryptocurrencies violations of the legislation, as it is the decentralized financial systems generating opportunities for crimes and terror financing. The moderate or mild laws were found in Switzerland following Germany and the UK has the most traditional and stringent laws of money laundering. Originality/value The paper has focused on the comparison of the three states in their AML laws comprehensively along with their attitude toward the crypto businesses.
+AD  - Deloitte & Touche GmbH Wirtschaftsprufungsgesell, Hamburg, GermanyC3  - Deloitte Touche Tohmatsu LimitedPU  - EMERALD GROUP PUBLISHING LTD
+PI  - BINGLEY
+PA  - HOWARD HOUSE, WAGON LANE, BINGLEY BD16 1WA, W YORKSHIRE, ENGLAND
+SN  - 1758-7808
+SN  - 1368-5201
+J9  - J MONEY LAUND CONTRO
+JI  - J. Money Laund. Control
+DA  - JUN 8
+PY  - 2022
+VL  - 25
+IS  - 3
+SP  - 656
+EP  - 670
+DO  - 10.1108/JMLC-06-2021-0060
+C6  - AUG 2021
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:000691333500001
+N1  - Times Cited in Web of Science Core Collection:  10
+Total Times Cited:  14
+Cited Reference Count:  19
+ER  -
+
+TY  - CPAPER
+AU  - Ikeno, Y
+AU  - Angel, J
+AU  - Panigrahi, S
+ED  - Matsuo, S
+ED  - Gudgeon, L
+ED  - Klages-Mundt, A
+ED  - Hernandez, DP
+ED  - Werner, S
+ED  - Haines, T
+ED  - Essex, A
+ED  - Bracciali, A
+ED  - Sala, M
+TI  - Soundness of Stablecoins
+T2  - FINANCIAL CRYPTOGRAPHY AND DATA SECURITY. FC 2022 INTERNATIONAL WORKSHOPS
+LA  - English
+CP  - 26th International Conference on Financial Cryptography and Data Security
+KW  - Stablecoins
+KW  - soundness
+KW  - regulatory monitoring
+KW  - smart contracts
+AB  - Stablecoin regulation is an important topic in crypto assets. As some assumed there were no regulations for crypto assets before, it can be painful for the crypto industry to be compliant with financial regulations. Traditional finance (tradfi) has experienced numerous crises over the centuries, and thus is strictly regulated. Regulators, having seen the impact of new financial technologies in the recent financial crisis, should not and cannot neglect the impact of new financial products, whether they are tradfi or defi. We can learn from history to find appropriate regulatory standards. In particular, we discuss monitoring items which can show the soundness of stablecoins. Regulators should require regular disclosure of assets backing stablecoins, sufficient overcollateralization, appropriate asset quality requirements to assure safety and liquidity, auditing for operational risk, AML/KYC compliance, and a dispute resolution process.
+AD  - Georgetown Univ, Washington, DC 20007 USAC3  - Georgetown UniversityPU  - SPRINGER INTERNATIONAL PUBLISHING AG
+PI  - CHAM
+PA  - GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN  - 0302-9743
+SN  - 1611-3349
+SN  - 978-3-031-32415-4
+SN  - 978-3-031-32414-7
+J9  - LECT NOTES COMPUT SC
+PY  - 2023
+VL  - 13412
+SP  - 66
+EP  - 73
+DO  - 10.1007/978-3-031-32415-4_5
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:001423647700005
+N1  - Times Cited in Web of Science Core Collection:  2
+Total Times Cited:  3
+Cited Reference Count:  11
+ER  -
+
+TY  - JOUR
+AU  - Wu, JJ
+AU  - Lin, D
+AU  - Fu, QS
+AU  - Yang, S
+AU  - Chen, T
+AU  - Zheng, ZB
+AU  - Song, BW
+TI  - Toward Understanding Asset Flows in Crypto Money Laundering Through the Lenses of Ethereum Heists
+T2  - IEEE TRANSACTIONS ON INFORMATION FORENSICS AND SECURITY
+LA  - English
+KW  - Blockchains
+KW  - Bitcoin
+KW  - Computer hacking
+KW  - Smart contracts
+KW  - Security
+KW  - Decentralized applications
+KW  - Behavioral sciences
+KW  - Blockchain
+KW  - cryptocurrency
+KW  - anti-money laundering
+AB  - With the overall momentum of the blockchain industry, financial crimes related to blockchain crypto-assets are becoming increasingly prevalent. After committing a crime, the main goal of cybercriminals is to obfuscate the source of the illicit funds in order to convert them into cash and get away with it. Many studies have analyzed money laundering (ML) in the field of the traditional financial sector. However, in terms of the emerging blockchain crypto-asset ecosystem, there is currently only one public anti-money laundering (AML) dataset for Bitcoin- the Elliptic dataset, whose binary labels (licit vs. illicit transactions) cannot cover the ML behaviors in the evergrowing crypto-asset market. To fill this gap, in this paper, we propose a framework named XBlockFlow which identifies ML addresses starting from Ethereum heist incidents and obtains the first detailed Ethereum ML dataset named $\textit {EthereumHeist}$ , and then conducts a comprehensive feature and evolution analysis on the $\textit {EthereumHeist}$ dataset according to the three main phases of ML. We first search for the source cybercriminal accounts including exchange hackers, DeFi exploiters, and scammers. Then, employing the idea of taint analysis, we track the diverse downstream transactions and addresses layer by layer. At the end of tracking, we identify and categorize service providers, and go a step further to investigate advanced ML methods that do not exist in the Bitcoin scenario, e.g. token swap and counterfeit token creation. Based on the ML identification results, we obtain many interesting findings about crypto-asset money laundering, observing the escalating money laundering methods such as creating counterfeit tokens and masquerading as speculators.
+AD  - Sun Yat sen Univ, Sch Software Engn, Zhuhai 519082, Peoples R ChinaAD  - Sun Yat Sen Univ, Sch Comp Sci & Engn, Guangzhou 510006, Peoples R ChinaAD  - Univ Elect Sci & Technol China, Sch Comp Sci & Engn, Chengdu 611731, Peoples R ChinaAD  - Ant Grp, Hangzhou 310013, Peoples R ChinaC3  - Sun Yat Sen UniversityC3  - Sun Yat Sen UniversityC3  - University of Electronic Science & Technology of ChinaC3  - Ant GroupFU  - National Natural Science Foundation of China
+FX  - No Statement Available
+PU  - IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC
+PI  - PISCATAWAY
+PA  - 445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA
+SN  - 1556-6013
+SN  - 1556-6021
+J9  - IEEE T INF FOREN SEC
+JI  - IEEE Trans. Inf. Forensic Secur.
+PY  - 2024
+VL  - 19
+SP  - 1994
+EP  - 2009
+DO  - 10.1109/TIFS.2023.3346276
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:001136791100014
+N1  - Times Cited in Web of Science Core Collection:  46
+Total Times Cited:  55
+Cited Reference Count:  58
+ER  -
+
+TY  - JOUR
+AU  - Tarasenko, O
+AU  - Tykhonova, O
+AU  - Herasymenko, L
+AU  - Dykyi, A
+AU  - Sakharova, O
+AU  - Blyzniuk, I
+TI  - FINANCIAL AND LEGAL THREATS TO BANKING SECURITY IN THE EUROPEAN UNION COUNTRIES IN THE CONTEXT OF CRYPTO-ASSET REGULATION
+T2  - FINANCIAL AND CREDIT ACTIVITY-PROBLEMS OF THEORY AND PRACTICE
+LA  - English
+KW  - crypto-asset regulation
+KW  - Saati method
+KW  - TOPSIS
+KW  - integral index
+KW  - compliance risks
+KW  - cyber-operational vulnerability
+KW  - banking security
+KW  - crypto-assets
+KW  - financial and legal threats
+KW  - European Union countries
+AB  - The article is devoted to the study of financial and legal threats to banking security in the European Union countries in the context of crypto-asset regulation. The relevance of the topic is due to the fact that the spread of crypto-assets, stablecoins, tokenized financial products, and service providers for crypto-assets forms new channels of influence on the banking sector, which cannot be assessed only using traditional indicators of capital, liquidity, profitability, and problem loans. The purpose of the article is to substantiate and test a methodological approach to assessing financial and legal threats to banking security in the European Union countries based on a combination of multi-criteria analysis, integral index, TOPSIS method, scenario modeling and regression testing. The study used the Saati hierarchy analysis method to determine the weights of criteria, normalization of indicators to form a comparable data matrix, integral assessment to determine the overall level of threats, the TOPSIS method to rank countries, and regression analysis to test the impact of aggregated factors on the final level of banking vulnerability. The proposed model covers classic banking vulnerability, financial and legal crypto risk, regulatory unpreparedness, anti-money laundering risks, sanctions risks, and cyber-operational vulnerability. The modeling results showed that financial and legal crypto risk has the highest impact on banking security, while traditional financial indicators form only one of the components of the overall threat. It is proven that a more complete application of European regulation of crypto assets can reduce the level of threats; however, the stressful growth of the crypto market pressure can quickly increase vulnerability even in countries with relatively stable banking indicators. The practical significance of the results lies in the possibility of using the proposed model by banks, regulators, and financial supervisory authorities for early detection of financial and legal threats and formation of priorities for supervisory policy.
+AD  - Natl Acad Internal Affairs, Kyiv, UkraineAD  - Natl Acad Internal Affairs, Dept Operat Invest & Natl Secur, Kyiv, UkraineAD  - Zhytomyr Polytech State Univ, Dept Natl Secur Publ Management & Adm, Zhytomyr, UkraineAD  - Educ & Sci Inst Law, Res Lab State Bldg & Law Enforcement Problems, Kyiv, UkraineAD  - Natl Acad Internal Affairs, Educ & Sci Inst Law & Psychol, Res Lab State Bldg & Law Enforcement Problems, Kyiv, UkraineC3  - Ministry of Education & Science of UkraineC3  - Zhytomyr Polytechnic State UniversityPU  - FINTECHALIANCE
+PI  - Kyiv
+PA  - Highway Kharkivska, bldg 180/21, Kyiv, UKRAINE
+SN  - 2306-4994
+SN  - 2310-8770
+J9  - FINANC CREDIT ACT
+JI  - Financ. Credit Act.
+PY  - 2026
+VL  - 3
+IS  - 68
+SP  - 48
+EP  - 58
+DO  - 10.55643/fcaptp.3.68.2026.5243
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001813215700003
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  20
+ER  -
+
+TY  - CPAPER
+AU  - Xiong, XH
+AU  - Huth, M
+AU  - Knottenbelt, W
+A1  - IEEE
+TI  - REGKYC: Supporting Privacy and Compliance Enforcement for KYC in Blockchains
+T2  - 2025 IEEE INTERNATIONAL CONFERENCE ON BLOCKCHAIN AND CRYPTOCURRENCY, ICBC
+LA  - English
+CP  - 7th International Conference on Blockchain and Cryptocurrency-ICBC-Annual
+KW  - Blockchain
+KW  - Compliance
+KW  - Privacy
+KW  - Know Your Customer (KYC)
+KW  - Attribute-Based Access Control (ABAC)
+KW  - SIZE
+AB  - Know Your Customer (KYC) is a core component of the Anti-Money Laundering (AML) framework, designed to prevent illicit activities within financial systems. However, enforcing KYC and AML on blockchains remains challenging due to difficulties in establishing accountability and preserving user privacy. This study proposes REGKYC, a privacy-preserving AttributeBased Access Control (ABAC) framework that balances user privacy with externally mandated KYC and AML requirements. REGKYC leverages a structured ABAC model to support the flexible verification of KYC attributes and the enforcement of compliance policies, providing benefits to multiple stakeholders. First, it enables legitimate users to meet compliance requirements while preserving the privacy of their on-chain activities. Second, it empowers Crypto-asset Service Providers (CASPs) to tailor compliance policies to operational needs, ensuring adaptability to evolving regulations. Finally, it enhances regulatory accountability by enabling authorized deanonymization of malicious actors. We hope this work inspires future research to harmonize user privacy and regulatory compliance in blockchain systems.
+AD  - Imperial Coll London, London, EnglandAD  - Tech Univ Nurnberg, Nurnberg, GermanyC3  - Imperial College LondonPU  - IEEE
+PI  - NEW YORK
+PA  - 345 E 47TH ST, NEW YORK, NY 10017 USA
+SN  - 979-8-3315-4135-4
+SN  - 979-8-3315-4136-1
+PY  - 2025
+SP  - 467
+EP  - 471
+DO  - 10.1109/ICBC64466.2025.11114514
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:001568940100035
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  1
+Cited Reference Count:  28
+ER  -
+
+TY  - JOUR
+AU  - Nguyen, NM
+AU  - Hoang, VT
+TI  - Designing a law-data-SupTech framework for crypto-asset supervision: a frontier-market blueprint from Vietnam
+T2  - JOURNAL OF FINANCIAL REGULATION AND COMPLIANCE
+LA  - English
+KW  - Crypto-assets
+KW  - Supervisory technology
+KW  - Law-data-SupTech
+KW  - Financial regulation
+KW  - Frontier markets
+KW  - Vietnam
+AB  - Purpose-This paper aims to examine how Vietnamese regulators can narrow the supervisory gap in cryptoasset markets by pairing recent legal reforms with a low-cost law-data-SupTech strategy. Vietnam is treated as a crypto-intensive frontier market where household adoption is high while supervisory capacity and data infrastructures remain thin. Design/methodology/approach-This paper adopts a design-oriented regulatory methodology. It combines doctrinal analysis of Vietnam's post-2022 anti-money laundering (AML), digital technology and fintechsandbox instruments with focused comparison of Financial Action Task Force, Financial Stability Board and International Organization of Securities Commissions standards and practice in the EU and Singapore. Rather than empirically testing an existing SupTech system, it specifies the legal, data and institutional conditions for artificial intelligence (AI)-enabled supervision in a crypto-intensive frontier market. Findings-The analysis identifies persistent gaps in the identification of crypto-asset service providers, including virtual asset service providers for anti-money laundering and counter-terrorist financing purposes, the standardisation of reporting duties and the systematic use of on-chain analytics in day-to-day supervision. It proposes a sequenced strategy in which Decree 94/2025's sandbox operates as a SupTech sandbox that generates clean, labelled data sets for supervisory AI before any wider rollout to the broader market. Practical implications-The framework offers a staged but realistic way for frontier-market supervisors to align licencing, reporting and analytics under tight fiscal and human-resource constraints, and to experiment with SupTech tools without large upfront investments in data platforms. Originality/value-This paper delivers one of the first concrete law-data-SupTech blueprints tailored to Vietnam's 2025 reforms and shows how sandbox-generated data can support AI-enabled supervision in other crypto-intensive emerging markets.
+AD  - Banking Acad Vietnam, Fac Law, Hanoi City, VietnamC3  - Banking Academy of VietnamFU  - Banking Academy of Vietnam
+FX  - This research was financially supported by the Banking Academy of Vietnam.
+PU  - EMERALD GROUP PUBLISHING LTD
+PI  - Leeds
+PA  - Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE, ENGLAND
+SN  - 1358-1988
+SN  - 1740-0279
+J9  - J FINANC REGUL COMPL
+JI  - J. Financ. Regul. Compliance
+DA  - 2026 OCT 8
+PY  - 2026
+DO  - 10.1108/JFRC-11-2025-0401
+C6  - OCT 2026
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001896800700001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  43
+ER  -
+
+TY  - JOUR
+AU  - Barbereau, T
+AU  - Bodó, B
+TI  - Beyond financial regulation of crypto-asset wallet software: In search of secondary liability
+T2  - COMPUTER LAW & SECURITY REVIEW
+LA  - English
+KW  - Blockchain
+KW  - Crypto-asset
+KW  - Non-custodial wallet
+KW  - Secondary liability
+KW  - Decentralised finance
+AB  - Since Bitcoin, the blockchain space considerably evolved. One crucial piece of software to interact with blockchains and hold private-public key pairs to distinct crypto-assets and securities are wallets. Wallet software can be offered by liable third-parties ('custodians') who hold certain rights over assets and transactions. As parties subject to financial regula-tion, they are to uphold Anti-money Laundering and Combating the Financing of Terrorist (AML/CFT) standards by undertaking Know-Your-Customer (KYC) checks on users of their services.In juxtaposition, wallet software can also be issued without the involvement of a liable third-party. As no KYC is performed and users have full 'freedom to act', such 'non-custodial' wallet software is popular in criminal undertakings. They are required to interact with peer-to-peer applications and organisations running on blockchains whose benefits are not the subject of this paper. To date, financial regulation fails to adequately address such wallet software because it presumes the existence of a registered, liable entity offering said soft-ware. As illustrated in the case of Tornado Cash, financial regulation fails to trace chains of secondary liability. Alas, the considered solution is a systematic surveillance of all transac-tions.Against this backdrop, this paper sets forth an alternative approach rooted in copy-right law. Concepts that pertain to secondary liability prove of value to develop a flexible, principles-based approach to the regulation of non-custodial wallet software that accounts for both, infringing and non-infringing uses.& COPY; 2023 Tom Barbereau and Balazs Bodo. Published by Elsevier Ltd. This is an open access article under the CC BY license ( http://creativecommons.org/licenses/by/4.0/ )
+AD  - Univ Luxembourg, Interdisciplinary Ctr Secur Reliabil & Trust SnT, 29 Av John F Kennedy, Esch Sur Alzette, LuxembourgAD  - Univ Amsterdam, Inst Informat Law IViR, Nieuwe Achtergracht 166, Amsterdam, NetherlandsC3  - University of LuxembourgC3  - University of AmsterdamFU  -  [759681]; European Union's Horizon 2020 research and innovation pro-gram
+FX  - This research was funded in whole by the Luxembourg National Research Fund (FNR) and PayPal, PEARL grant reference 13342933/Gilbert Fridgen. For the purpose of open access, the author has applied a Creative Commons Attribution 4.0 International (CC BY 4.0) license to any Author Accepted Manuscript version arising from this submission. The Blockchain and Society Policy Research Lab has received funding from the European Research Council under the European Union's Horizon 2020 research and innovation program (grant agreement no. 759681)& nbsp;.r European Union's Horizon 2020 research and innovation pro-gram (grant agreement no. 759681) .
+PU  - ELSEVIER ADVANCED TECHNOLOGY
+PI  - OXFORD
+PA  - OXFORD FULFILLMENT CENTRE THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, OXON, ENGLAND
+SN  - 2212-473X
+SN  - 2212-4748
+J9  - COMPUT LAW SECUR REV
+JI  - Comput. Law Secur. Rev.
+DA  - JUL
+PY  - 2023
+VL  - 49
+C7  - 105829
+DO  - 10.1016/j.clsr.2023.105829
+C6  - MAY 2023
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001053640800001
+N1  - Times Cited in Web of Science Core Collection:  26
+Total Times Cited:  36
+Cited Reference Count:  104
+ER  -
+
+TY  - CPAPER
+AU  - Ordekian, M
+AU  - Becker, I
+AU  - Vasek, M
+ED  - Essex, A
+ED  - Kulyk, O
+ED  - Klages-Mundt, A
+ED  - Werner, S
+ED  - Goodell, G
+ED  - Bracciali, A
+ED  - Perez, D
+ED  - Gudgeon, L
+ED  - Matsuo, S
+TI  - Shaping Cryptocurrency Gatekeepers with a Regulatory "Trial and Error"
+T2  - FINANCIAL CRYPTOGRAPHY AND DATA SECURITY. FC 2023 INTERNATIONAL WORKSHOPS, FC 2023
+LA  - English
+CP  - 8th Workshop on Advances in Secure Electronic Voting (Voting) / 4th Workshop on Coordination of Decentralized Finance (CoDecFin) / 3rd Workshop on Decentralized Finance (DeFi) / 7th Workshop on Trusted Smart Contracts (WTSC)
+KW  - BITCOIN
+KW  - CURRENCIES
+KW  - TRACKING
+AB  - In the past fifteen years, cryptocurrencies have grown from a whitepaper released on a mailing list to an ecosystem supporting millions of transactions a day using a whole host of technology never imagined before. However, governments have been slow to keep up. We present an analysis of regulatory developments from within the EU and by the Financial Action Task Force (FATF). These regulatory responses focus on intermediaries such as cryptocurrency exchanges, and wallet providers. We trace the AML/CFT policy recommendationsmade by the FATF, and examine the EU's Fifth Anti-Money Laundering Directive and upcoming Markets in Crypto-Assets (MiCA) regulation. Here we find a natural tension: the pace of regulation is slower than the pace of technology, so the scope is non-comprehensive, yet current trials to accelerate this pace are leading to subtle conflicting errors. These findings present a deeper understanding of the ongoing regulatory dilemma, its essence, and suggest directions for the future of cryptocurrency regulation.
+AD  - UCL, London, EnglandC3  - University of LondonC3  - University College LondonFU  - Engineering and Physical Sciences Research Council [EP/S022503/1]
+FX  - This work was supported by the Engineering and Physical Sciences Research Council [grant number EP/S022503/1].
+PU  - SPRINGER INTERNATIONAL PUBLISHING AG
+PI  - CHAM
+PA  - GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN  - 0302-9743
+SN  - 1611-3349
+SN  - 978-3-031-48806-1
+SN  - 978-3-031-48805-4
+J9  - LECT NOTES COMPUT SC
+PY  - 2024
+VL  - 13953
+SP  - 113
+EP  - 132
+DO  - 10.1007/978-3-031-48806-1_8
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:001166792400008
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  83
+ER  -
+
+TY  - JOUR
+AU  - El-Gheriani, M
+AU  - Hashish, A
+TI  - Harnessing the crypto-horse. Factors affecting a friendly regulator of the crypto-industry: Dubai as a test case
+T2  - INFORMATION & COMMUNICATIONS TECHNOLOGY LAW
+LA  - English
+KW  - Virtual assets
+KW  - crypto assets
+KW  - FATF
+KW  - blockchain
+KW  - UAE
+KW  - anti-money laundering (AML)
+KW  - Dubai
+AB  - This article examines the dilemma facing a friendly legislature attempting to foster and support innovation while at the same time abiding by demands of a skeptic, probably outright hostile, international watchdog to further examine to what extent we have moved from the rules and theories of the law of the horse toward a crypto-law. The article presents the test case of the regulatory framework enacted in the United Arab Emirates, specifically in Dubai, where we think the contrast between the aim and the tools could not be more apparent.
+AD  - United Arab Emirates Univ, Coll Law, Private Law Dept, Al Ain, U Arab EmiratesAD  - Alexandria Univ, Fac Law, Commercial & Maritime Law Dept, Alexandria, EgyptAD  - Cornell Univ, Ithaca, NY USAAD  - Univ Calif Berkeley, Berkeley, CA USAAD  - United Arab Emirates Univ, Coll Law, Publ Law Dept, Al Ain, U Arab EmiratesAD  - Alexandria Univ, Fac Law, Criminal Law Dept, Alexandria, EgyptAD  - George Washington Univ, Washington, DC 20052 USAAD  - Univ Kansas, Lawrence, KS 66045 USAC3  - United Arab Emirates UniversityC3  - Egyptian Knowledge Bank (EKB)C3  - Alexandria UniversityC3  - Cornell UniversityC3  - University of California SystemC3  - University of California BerkeleyC3  - United Arab Emirates UniversityC3  - Egyptian Knowledge Bank (EKB)C3  - Alexandria UniversityC3  - George Washington UniversityC3  - University of KansasPU  - ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI  - ABINGDON
+PA  - 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN  - 1360-0834
+SN  - 1469-8404
+J9  - INF COMMUN TECHNOL L
+JI  - Inf. Commun. Technol. Law
+DA  - SEP 2
+PY  - 2025
+VL  - 34
+IS  - 3
+SP  - 241
+EP  - 261
+DO  - 10.1080/13600834.2025.2452718
+C6  - FEB 2025
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001421676000001
+N1  - Times Cited in Web of Science Core Collection:  3
+Total Times Cited:  6
+Cited Reference Count:  14
+ER  -
+
+TY  - JOUR
+AU  - Oreskovic, L
+AU  - Bajakic, I
+TI  - REGULATING DeFi: SAFEGUARDING MARKET INTEGRITY WHILE MANAGING HIGH EXPECTATIONS*
+T2  - CROATIAN YEARBOOK OF EUROPEAN LAW & POLICY
+LA  - English
+KW  - decentralised finance (DeFi)
+KW  - MiCA
+KW  - crypto assets
+KW  - finan- cial regulation
+KW  - consumer protection
+KW  - AML
+KW  - jurisdictional issues
+AB  - Digital finance has contributed to the dematerialisation and disintermediation offinancial transactions. Technological innovations, namely blockchain technology and smart contracts, have generated an additional ecosystem - decentralised finance (DeFi). Since its main characteristics are pseudonymity and a lack of intermediaries, which are currently challenging to systemically evaluate, it requires an equally innovative approach from policy makers, regulators, and legislators. The purpose of the paper is twofold. Firstly, it illuminates market trends and highlights the emerging risks associated with DeFi. Secondly, it examines policies, legislative proposals, and existing regulation, focusing on three main areas: consumer protection, anti-money laundering, and determining jurisdiction and applicable law. Drawing on a qualitative analysis of primary sources, namely EU and US legislation, and supported by relevant reports and case studies made by financial authorities, international standard-setting bodies, and business associations, this paper adopts a theoretical approach. It puts forward arguments in favour of the hypothesis that regulatory certainty fosters a favourable environment for the development of financial services in the realm of crypto innovations, a correlation that will hopefully hold significance within the context of DeFi.
+AD  - Univ Zagreb, Fac Law, EU Financial Markets & Regulat, Zagreb, CroatiaC3  - University of ZagrebPU  - UNIV ZAGREB, FAC LAW
+PI  - ZAGREB
+PA  - TRG MARSALA TITA 14, ZAGREB, 10000, CROATIA
+SN  - 1845-5662
+J9  - CROAT YEARB EUR LAW
+JI  - Croat. Yearb. EUr. Law Policy
+PY  - 2024
+VL  - 20
+DO  - 10.3935/cyelp.20.2024.575
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001421433600004
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  1
+Cited Reference Count:  66
+ER  -
+
+TY  - JOUR
+AU  - Feridun, M
+TI  - Drivers of cryptocurrency regulation: cross-country empirical evidence from US congress data
+T2  - APPLIED ECONOMICS LETTERS
+LA  - English
+KW  - Cryptocurrency
+KW  - financial regulation
+KW  - crypto assets
+KW  - logistic regression
+AB  - This article undertakes a cross-country empirical analysis of the cryptocurrency regulations from around the world based on a data set drawn from the November 2021 Update of the United States Law Library of Congress report on the regulation of cryptocurrencies around the world. Based on the cross-country information provided in the report, a binary variable was constructed to reflect cryptocurrency regulations in the form of an application of tax legislation and/or anti-money laundering and counter-terrorist financing (AML/CFT) laws at the jurisdiction level. Results of cross-country logit regressions show that cryptocurrency regulation is significantly and positively associated with perceptions of corruption and bribery and significantly and negatively associated with AML/CFT framework and price stability policy.
+AD  - Eastern Mediterranean Univ, Dept Banking & Finance, Gazi Magosa, TurkiyeAD  - Eastern Mediterranean Univ, Dept Banking & Finance, TR-99628 Gazi Magosa, TurkiyeC3  - Eastern Mediterranean UniversityC3  - Eastern Mediterranean UniversityPU  - ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI  - ABINGDON
+PA  - 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN  - 1350-4851
+SN  - 1466-4291
+J9  - APPL ECON LETT
+JI  - Appl. Econ. Lett.
+DA  - SEP 20
+PY  - 2025
+VL  - 32
+IS  - 16
+SP  - 2380
+EP  - 2383
+DO  - 10.1080/13504851.2024.2332593
+C6  - MAR 2024
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001189603400001
+N1  - Times Cited in Web of Science Core Collection:  3
+Total Times Cited:  3
+Cited Reference Count:  11
+ER  -
+
+TY  - JOUR
+AU  - Guillaume, F
+AU  - Humbel, C
+TI  - Crypto-assets and blockchain-based legal infrastructure under Swiss law: regulatory framework, private-law treatment and emerging challenges
+T2  - TALTECH JOURNAL OF EUROPEAN STUDIES
+LA  - English
+KW  - crypto-assets
+KW  - decentralised autonomous organisation (DAO)
+KW  - DLT securities
+KW  - financial market regulation
+KW  - on-chain dispute resolution
+KW  - smart contract
+KW  - stablecoins and CBDC
+KW  - tokenisation
+AB  - This contribution examines the legal and regulatory framework governing crypto-assets and blockchain-based legal infrastructure under Swiss law. Switzerland follows a technology-neutral and functional regulatory approach that seeks to accommodate innovation while preserving legal certainty, consumer protection, financial stability and market integrity. Against this background, this article first analyses the legal status of crypto-assets in Switzerland, focusing on token classifications under the Swiss Financial Market Supervisory Authority (FINMA) guidelines and their treatment under Swiss banking and financial market law. Particular attention is paid to the qualification of tokens as securities, applicable licensing requirements and anti-money-laundering obligations affecting crypto-related activities. The contribution then describes current regulatory developments relating to stablecoins and central bank digital currencies, including the prospects of a Swiss wholesale CBDC, and examines their systemic implications for the broader crypto ecosystem.Beyond financial regulation, this article explores the emergence of blockchain as a legal infrastructure, addressing the evidentiary value of on-chain records, the legal treatment of DAOs and the rise of blockchain-based dispute resolution mechanisms. A further section is devoted to the tokenisation of real-world assets, analysing both its private-law implications and the private international law challenges arising from cross-border tokenised transactions. The contribution then turns to the legal treatment of smart contracts and automated contracting under Swiss law, highlighting the limits of code-based execution and the continued relevance of traditional contract law requirements. Finally, the article briefly considers the limited role of regulatory sandboxes and experimental frameworks in Switzerland as instruments of innovation policy. Overall, the contribution argues that the Swiss approach offers a coherent and adaptable model while underscoring the need for continued adjustment of the legal framework as technology evolves.
+AD  - Univ Neuchatel, Ave Premier Mars 26, CH-2000 Neuchatel, SwitzerlandAD  - LexTech Inst, Ave Premier Mars 26, CH-2000 Neuchatel, SwitzerlandAD  - Univ Lucerne, Frohburgstr 3, CH-6002 Luzern, SwitzerlandAD  - Zug Inst Blockchain Res, Frohburgstr 3, CH-6002 Luzern, SwitzerlandC3  - University of NeuchatelC3  - University of LucernePU  - Paradigm Publishing Services-De Gruyter Brill Sp Zoo
+PI  - Warsaw
+PA  - ul Nowogrodzka 4/3, Warsaw, POLAND
+SN  - 2674-4600
+SN  - 2674-4619
+J9  - TALTECH J EUR STUD
+JI  - TalTech J. Eur. Stud.
+DA  - JUN 1
+PY  - 2026
+VL  - 16
+IS  - 1
+SP  - 56
+EP  - 84
+DO  - 10.2478/bjes-2026-0004
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001805843000006
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  86
+ER  -
+
+TY  - CHAP
+AU  - Orchard, S
+ED  - Goldbarsht, D
+ED  - DeKoker, L
+TI  - Money Laundering Risks: The Case of Non-fungible Tokens-Key Recommendations for Australia
+T2  - FINANCIAL CRIME, LAW AND GOVERNANCE: Navigating Challenges in Different Contexts
+LA  - English
+KW  - BITCOIN
+AB  - As criminals continue to generate cryptocurrencies via fraudulent means, non-fungible tokens are well suited to act as vehicles to launder such funds outside of the regulatory oversight and protections of the Australian Transaction Reports and Analysis Centre. Unlike cryptocurrency exchanges, non-fungible tokens are currently not regulated directly under the Anti-Money Laundering and Counter Terrorism Financing Act 2006 (Cth). In August 2022, the newly elected Albanese Government announced an unprecedented 'token mapping' exercise in order to classify specific crypto assets and identify the gaps in the crypto asset regulatory market. This article aims to answer the question: How could the Australian antimoney laundering regulatory landscape be reformed in order to comply with updated global standards and adequately protect the non-fungible token ecosystem from money laundering exploitation? The first part of this paper presents a technical examination of non-fungible tokens and their ecosystem. Secondly, it is discussed whether non-fungible tokens are able to be utilised by criminals to launder illicit proceeds. Thirdly, drawing upon the normative system of recommendations and updated guidance as outlined by the Financial Action Task Force, Australia's existing crypto asset regulatory landscape is critically analysed insofar as illuminating a rigid reliance on traditional anti-money laundering measures incongruent with the nascent risks posed by non-fungible tokens and their associated markets. Finally, this paper analyses Australia's level of technical compliance with customer due diligence requirements and the Travel Rule and recommends incorporating select non-fungible token service providers as regulated entities, requiring the implementation of risk-based Know Your Customer processes informed by a de minimis threshold.
+AD  - Supreme Court New South Wales, Sydney, NSW, AustraliaPU  - SPRINGER INTERNATIONAL PUBLISHING AG
+PI  - CHAM
+PA  - GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN  - 1534-6781
+SN  - 978-3-031-59547-9
+SN  - 978-3-031-59549-3
+SN  - 978-3-031-59546-2
+J9  - IUS GENTIUM-COMP PER
+PY  - 2024
+VL  - 116
+SP  - 229
+EP  - 255
+DO  - 10.1007/978-3-031-59547-9_10
+DO  - 10.1007/978-3-031-59547-9
+WE  - Book Citation Index – Social Sciences & Humanities (BKCI-SSH)AN  - WOS:001352121100010
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  72
+ER  -
+
+TY  - JOUR
+AU  - Benson, V
+AU  - Adamyk, B
+AU  - Chinnaswamy, A
+AU  - Adamyk, O
+TI  - Harmonising cryptocurrency regulation in Europe: opportunities for preventing illicit transactions
+T2  - EUROPEAN JOURNAL OF LAW AND ECONOMICS
+LA  - English
+KW  - Blockchain
+KW  - Cryptocurrency
+KW  - Regulation
+KW  - Decentralised finance
+KW  - Non-fungible tokens
+KW  - Smart contract
+KW  - G18
+KW  - K20
+AB  - This study focuses on the analysis of cryptocurrency regulatory developments in Europe. The aim is to review national crypto-legislation in Europe and the EU's latest initiative to create designated regulatory instruments for the crypto-economy. This study assessed whether the European Union's Regulation on Markets in Crypto-Assets (MiCA) would have the intended effect. Drawing on the results of a survey of crypto experts from five European countries, this study evaluated the effectiveness of current regulation across Europe and how it can be improved to reduce financial crimes. The findings show that a unified national legal framework for regulating transactions with crypto assets does not exist in European countries. Current crypto regulations are dictated by anti-money laundering recommendations. This study provides suggestions for improving MiCA regulation. The article offers recommendations for an international regulatory standard for crypto assets and insights for increasing efficiency in regulating DeFi, NFTs, and smart contracts.
+AD  - Aston Univ, Cyber Secur Innovat Res Ctr, Cybersecur Management, Birmingham B4 7ET, EnglandAD  - Aston Univ, Cyber Secur Innovat Res Ctr, FinTech & Cryptocurrency Area, Birmingham B4 7ET, EnglandAD  - Loughborough Univ, Accounting & Audit Area, Accounting & Finance Grp, Loughborough LE11 3TU, EnglandC3  - Aston UniversityC3  - Aston UniversityC3  - Loughborough UniversityFU  - The European Union's Horizon 2020 Programme
+FX  - No Statement Available
+PU  - SPRINGER
+PI  - NEW YORK
+PA  - ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+SN  - 0929-1261
+SN  - 1572-9990
+J9  - EUR J LAW ECON
+JI  - Eur. J. Law Econ.
+DA  - APR
+PY  - 2024
+VL  - 57
+IS  - 1-2
+SP  - 37
+EP  - 61
+DO  - 10.1007/s10657-024-09797-w
+C6  - MAR 2024
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001179998500001
+N1  - Times Cited in Web of Science Core Collection:  24
+Total Times Cited:  35
+Cited Reference Count:  58
+ER  -
+
+TY  - JOUR
+AU  - Szwajdler, P
+TI  - Considerations on the Construction of Future Financial Regulations in the Field of Initial Coin Offering
+T2  - EUROPEAN BUSINESS ORGANIZATION LAW REVIEW
+LA  - English
+KW  - Initial Coin Offering
+KW  - Cryptocurrencies
+KW  - New financial legal framework
+AB  - Legal issues of ICOs are significant in the contemporary financial world because this method of capital formation is becoming widespread. In spite of the significance of ICOs, there are no financial regulations in this field in the most important legal systems. Therefore, research concerning future legal provisions in the area of ICOs is needed. This paper concerns issues related to the scope and structure of future financial regulations applicable to ICOs. The author focuses on principles on which legal provisions in the field of ICOs should be based. National, European and international matters are discussed separately in this work. Matters regarding a future international organisation competent in issues of crypto-assets are elaborated. Furthermore, the author proposes to create a model convention on cryptocurrencies and bilateral agreements on the exchange of information in crypto-asset matters. Disclosure obligations, anti-manipulation provisions and anti-money laundering principles are also set out. Moreover, the author discusses issues regarding audit requirements, special methods of registration and innovative payment rules for crypto-asset purposes. Finally, recommendations concerning ICOs are made separately for national, European and international purposes. The author believes that the conclusions in this paper can be useful not only for legislators but also for international actors, European institutions and legal researchers.
+AD  - Kazimierz Wielki Univ Bydgoszcz, Inst Law & Econ, Pl Weyssenhoffa 11, PL-85072 Bydgoszcz, PolandC3  - Kazimierz Wielki UniversityPU  - SPRINGER HEIDELBERG
+PI  - HEIDELBERG
+PA  - TIERGARTENSTRASSE 17, D-69121 HEIDELBERG, GERMANY
+SN  - 1566-7529
+SN  - 1741-6205
+J9  - EUR BUS ORGAN LAW RE
+JI  - Eur. Bus. Organ. Law Rev.
+DA  - SEP
+PY  - 2022
+VL  - 23
+IS  - 3
+SP  - 671
+EP  - 709
+DO  - 10.1007/s40804-021-00225-z
+C6  - NOV 2021
+WE  - Social Science Citation Index (SSCI)AN  - WOS:000714504600001
+N1  - Times Cited in Web of Science Core Collection:  6
+Total Times Cited:  6
+Cited Reference Count:  85
+ER  -
+
+TY  - JOUR
+AU  - Iefymenko, TI
+AU  - Dmytrenko, TL
+TI  - DEVELOPMENT AND INTEGRATION OF DIGITAL CURRENCIES IN THE VIRTUAL ASSET MARKET
+T2  - SCIENCE AND INNOVATION
+LA  - English
+KW  - virtual assets
+KW  - central bank digital currencies
+KW  - e-hryvnia
+KW  - stablecoins
+KW  - crypto assets
+KW  - cryptocurrency
+KW  - service providers related to virtual asset circulation
+KW  - digital finance
+AB  - Introduction. In the evolving digital economy, a diverse range of tools plays a pivotal role, including virtual assets, central bank digital currencies (CBDCs), private currencies issued by commercial banks, and instruments from private financial groups. A key requirement for the harmonious and efficient functioning of this ecosystem is the establishment of a comprehensive legal framework governing their circulation, accompanied by robust public and private governance mechanisms. Effective regulation of this sector is critical for maintaining the integrity of payment systems and financial markets, safeguarding investor interests, and promoting overall financial stability. Problem Statement. The advent of digital finance is reshaping approaches to public-private governance. From a legal perspective, legislative frameworks must address the dual challenges of mitigating the misuse of new financial tools in criminal schemes while fostering innovation. This necessitates implementing targeted preventive measures, modernizing crime-fighting activities, and adopting contemporary regulatory approaches, such as regulatory sandboxes, to facilitate innovation. Purpose. This research aims to outline national priorities for the development of digital finance, emphasizing the importance of collaborative efforts in managing the circulation of CBDCs and virtual assets. Materials and Methods. The study employs a combination of general scientific and specialized methods, including analysis, synthesis, grouping, description, and comparison of CBDCs and virtual assets. It also involves the theoretical generalization of the concept of digital assets. Results. The findings highlight the urgent need to advance the National Bank of Ukraine's e-hryvnia project to enhance the transparency of virtual asset circulation, legalize the virtual asset market in Ukraine in compliance with FATFstandards, and strengthen anti-money laundering and counter-financing of terrorism (AML/CFT) procedures. Conclusions. Implementing regulatory frameworks forthe virtual asset market, fostering its integration with banking institutions and payment systems, and introducing the e-hryvnia will bolster Ukraine's financial security. These measures will also support the country's reconstruction, modernization, and integration into the European Union.
+AD  - State Educ & Sci Estab Acad Financial Management, 38 Mykola Mikhnovsky Blvd, UA-01104 Kyiv, UkrainePU  - NATL ACAD SCIENCES UKRAINE
+PI  - KYIV
+PA  - 54 VOLODYMYRSKA STR, KYIV, 01601, UKRAINE
+SN  - 2409-9066
+SN  - 2413-4996
+J9  - SCI INNOV
+JI  - Sci. Innov.
+PY  - 2025
+VL  - 21
+IS  - 2
+SP  - 3
+EP  - 14
+DO  - 10.15407/scine21.02.003
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001468468000001
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  31
+ER  -
+
+TY  - JOUR
+AU  - Keskitalo, K
+AU  - Vaeyrynen, J
+TI  - Fennoscandic comparison on KYC obligations of a virtual currency provider
+T2  - JOURNAL OF MONEY LAUNDERING CONTROL
+LA  - English
+KW  - KYC
+KW  - Cryptocurrency
+KW  - Know your customer
+AB  - PurposeThis paper aims to analyse the virtual currency regulation especially in Finland, Sweden and Norway. Different member states had a bit differently incorporated regulation of AMLD5. Finland has gone the furthest in regulation and even issuers of virtual currency are under the Finnish regulation. Design/methodology/approachIn one hand, the study approach is legal dogmatics, but in other hand it is comparative legal research. Both approaches can be found in this paper. FindingsThe EEA is going from a more fragmented regulatory landscape based on 5th Anti-Money Laundering Directive to a more uniform regulatory approach provided by a legislative package that regulates crypto assets more broadly, coupled with an overhaul of the anti-money laundering rules, bringing them into a single European rulebook. Finland has taken a step further in this matter. Therefore, it would be reasonable for the AMLD5 scope to be expanded in this respect. It is a welcome development that the regulation will be unified and that investor protection will be better taken into account in the future as well. Originality/valueThis paper gives a picture of what kind of challenges is there in Fennoscandic in terms of money laundering regulation of virtual currencies. On the other hand, this paper brings into the discussion the rather clever solutions of Fennoscandic (especially Finland) regarding money laundering of virtual currencies.
+AD  - Univ Helsinki, Fac Law, City Ctr Campus, Helsinki, FinlandAD  - Settle Grp AS, Oslo, NorwayC3  - University of HelsinkiPU  - EMERALD GROUP PUBLISHING LTD
+PI  - BINGLEY
+PA  - HOWARD HOUSE, WAGON LANE, BINGLEY BD16 1WA, W YORKSHIRE, ENGLAND
+SN  - 1758-7808
+SN  - 1368-5201
+J9  - J MONEY LAUND CONTRO
+JI  - J. Money Laund. Control
+DA  - JUL 4
+PY  - 2023
+VL  - 26
+IS  - 7
+SP  - 167
+EP  - 180
+DO  - 10.1108/JMLC-12-2022-0168
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001023040200001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  1
+Cited Reference Count:  16
+ER  -
+
+TY  - JOUR
+AU  - Jon, W
+AU  - Yang, W
+TI  - Mapping South Korea's digital asset regulatory landscape: From criminal code to the recently implemented virtual asset user protection act
+T2  - COMPUTER LAW & SECURITY REVIEW
+LA  - English
+KW  - Digital asset
+KW  - Virtual asset
+KW  - Exchanges
+KW  - Anti-money laundering
+KW  - Virtual asset user protection act
+AB  - Historically, South Korea addressed digital assets only indirectly through the Criminal Code (fraud, unauthorized fundraising), anti-money laundering regulations, and the Capital Markets Act's securities provisions, leaving gaps in investor protection and market integrity. In response, the Virtual Asset User Protection Act (VAUPA) was enacted in 2023 and implemented in July 2024, establishing a dedicated regulatory regime for crypto-assets not classified as securities. VAUPA defines virtual assets broadly, prohibits unfair trading practices, and imposes strict obligations on virtual asset service providers, filling regulatory gaps that prior statutes and the Capital Markets Act left unaddressed. This reform created a dual regulatory structure: tokenized assets deemed securities remain governed by the Capital Markets Act, while other virtual assets fall under VAUPA. This article examines the legal interpretation and regulatory coherence of South Korea's evolving framework, evaluating whether VAUPA effectively enhances investor protection and regulatory clarity. By mapping this evolution, it contributes to the academic understanding of digital asset law and offers insights relevant to global regulatory debates.
+AD  - Korea Adv Inst Sci & Technol KAIST, Grad Sch Future Strategy, Daejeon, South KoreaC3  - Korea Advanced Institute of Science & Technology (KAIST)FU  - International Joint Research Project at Korea Advanced Institute of Science and Technology (KAIST) - Ministry of Science and ICT of the Republic of Korea
+FX  - This work was supported by the 2025 International Joint Research Project at Korea Advanced Institute of Science and Technology (KAIST) , funded by the Ministry of Science and ICT of the Republic of Korea.
+PU  - ELSEVIER ADVANCED TECHNOLOGY
+PI  - OXFORD
+PA  - OXFORD FULFILLMENT CENTRE THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, OXON, ENGLAND
+SN  - 2212-473X
+SN  - 2212-4748
+J9  - COMPUT LAW SECUR REV
+JI  - Comput. Law Secur. Rev.
+DA  - JUL
+PY  - 2025
+VL  - 57
+C7  - 106140
+DO  - 10.1016/j.clsr.2025.106140
+C6  - MAY 2025
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001498924600001
+N1  - Times Cited in Web of Science Core Collection:  6
+Total Times Cited:  6
+Cited Reference Count:  0
+ER  -
+
+TY  - JOUR
+AU  - Al-Tawil, TN
+TI  - Anti-money laundering regulation of cryptocurrency: UAE and global approaches
+T2  - JOURNAL OF MONEY LAUNDERING CONTROL
+LA  - English
+KW  - Money laundering
+KW  - Cryptocurrency
+KW  - Blockchain technology
+KW  - Cybercriminals
+AB  - PurposeThe purpose of this paper is to provide a high-level analysis of the intersection emerging cryptocurrency sector with anti-money laundering (AML) regulations and risk-based AML diligence systems maintained by financial institutions.Design/methodology/approachThe analysis begins with a description of cryptocurrencies, focusing specifically on how the supporting technologies and applications increase vulnerabilities. The information will lay the foundation for examining the vulnerabilities existing in the architecture of cryptocurrency technology, as well as potential targets for regulations. The second part of the analysis will then shift focus to defining the scope of the money laundering problem associated with cryptocurrencies. An in-depth understanding of the problem is necessary to inform tailored AML legislation and regulations. The third part of the analysis will explore emerging AML regulations that govern cryptocurrencies, focusing specifically on those being developed and implemented in the United Arab Emirates (UAE). The UAE regulations will then be compared to those of the USA and European Union (EU) for comparative analysis and best practices.FindingsThe UAE has a robust legal system aimed at bolstering AML efforts while supporting widespread integration of crypto assets into business and government operations. A review of the UAE's legislative framework reveals critical issues. First, the current regulations do not cover decentralized finance (DeFi) and non-fungible tokens (NFTs). The absence of clear regulations for DeFi and NFT protocols has created a leeway for money laundering and related criminal activities. Second, there is a high level of fragmentation in the UAE's legislative landscape. The UAE does not have uniform, national laws that apply to all the Emirates. Fragmentation is not unique to the UAE but a major global problem that affects the USA and EU. Therefore, it is necessary to adopt a tailored approach where standard rules and regulations are responsive to the diverse aspects of cryptocurrencies. The strategy is vital, as it will be impractical to create a single legislation or law that will cover all the crypto assets, including their diverse applications. Furthermore, the Financial Action Task Force (FATF) should develop a global standard that will support a unified/harmonized application of AML/counter-terrorist financing (CTF) laws and regulations related to cryptocurrencies and the blockchain technology.Originality/valueThe borderless nature of digital currency and exchanges means that the existing laws and regulations are inadequate to address cross-border money laundering activities. Thus, there is an urgent need of harmonizing global regulations to ensure uniformity in applications. The quest for harmonization should be a priority as the FATF works towards developing a global standard. The global standard will support a uniform application of AML/CTF laws and regulations related to cryptocurrencies and the blockchain technology.
+AD  - Ajman Univ, Coll Business Adm, Dept Management, Ajman, U Arab EmiratesC3  - Ajman UniversityPU  - EMERALD GROUP PUBLISHING LTD
+PI  - Leeds
+PA  - Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE, ENGLAND
+SN  - 1758-7808
+SN  - 1368-5201
+J9  - J MONEY LAUND CONTRO
+JI  - J. Money Laund. Control
+DA  - NOV 28
+PY  - 2023
+VL  - 26
+IS  - 6
+SP  - 1150
+EP  - 1164
+DO  - 10.1108/JMLC-07-2022-0109
+C6  - SEP 2022
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:000848845900001
+N1  - Times Cited in Web of Science Core Collection:  23
+Total Times Cited:  37
+Cited Reference Count:  23
+ER  -
+
+TY  - CPAPER
+AU  - Yuyama, T
+AU  - Katayama, K
+AU  - Brigner, P
+ED  - Essex, A
+ED  - Kulyk, O
+ED  - Klages-Mundt, A
+ED  - Werner, S
+ED  - Goodell, G
+ED  - Bracciali, A
+ED  - Perez, D
+ED  - Gudgeon, L
+ED  - Matsuo, S
+TI  - Proposal of Principles of DeFi Disclosure and Regulation
+T2  - FINANCIAL CRYPTOGRAPHY AND DATA SECURITY. FC 2023 INTERNATIONAL WORKSHOPS, FC 2023
+LA  - English
+CP  - 8th Workshop on Advances in Secure Electronic Voting (Voting) / 4th Workshop on Coordination of Decentralized Finance (CoDecFin) / 3rd Workshop on Decentralized Finance (DeFi) / 7th Workshop on Trusted Smart Contracts (WTSC)
+KW  - DeFi
+KW  - Regulation
+KW  - Disclosure
+KW  - Innovation trilemma
+KW  - Token
+KW  - DEX
+KW  - AML/CFT
+AB  - This paper proposes eight principles for DeFi disclosure and regulation based on the implications from the key challenges, risks, and questions. Such implications include Innovation Trilemma, whether a DeFi constitutes the "financial service" which participants are subject to consumer/investor protection needs to be considered, regulations from the perspective of systemic risk and anti-money laundering, establishment of a disclosure system and enforcement framework suitable for the characteristics of DeFi and crypto-assets. Creating a common disclosure platform in which national authorities and international standard-setting bodies could participate and give authority would be desirable. Such a framework would provide basic information regarding a DeFi, such as disclosure of data, governance mechanisms, token information, as well as information on audits, etc., and it would be a convenient way to check for compliance as well. Designing an appropriate common disclosure platform, that also considers participants' incentive structure, is very challenging and will be the subject of further research.
+AD  - Georgetown Univ, 3700 O St NW, Washington, DC 20057 USAAD  - Nomura Res Inst Ltd, Tokyo, JapanAD  - Elect Coin Co, Denver, CO USAC3  - Georgetown UniversityPU  - SPRINGER INTERNATIONAL PUBLISHING AG
+PI  - CHAM
+PA  - GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN  - 0302-9743
+SN  - 1611-3349
+SN  - 978-3-031-48806-1
+SN  - 978-3-031-48805-4
+J9  - LECT NOTES COMPUT SC
+PY  - 2024
+VL  - 13953
+SP  - 141
+EP  - 164
+DO  - 10.1007/978-3-031-48806-1_10
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:001166792400010
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  43
+ER  -
+
+TY  - JOUR
+AU  - Kovalenko, V
+AU  - Sheludko, S
+AU  - Bezkrovnyi, O
+AU  - Doroshenko, O
+AU  - Doroshenko, A
+AU  - Borsa, V
+TI  - BLOCKCHAIN PRINCIPLES' INTEGRATION INTO THE PAYMENT SECURITY ARCHITECTURE OF THE FINANCIAL SYSTEM
+T2  - FINANCIAL AND CREDIT ACTIVITY-PROBLEMS OF THEORY AND PRACTICE
+LA  - English
+KW  - blockchain
+KW  - payment security
+KW  - cryptocurrency
+KW  - AML/CFT
+KW  - digital transactions
+KW  - KYC
+KW  - RegTech
+AB  - The relevance of this study is driven by the rapid digitalisation of payment systems and the growing exposure of the financial system to cyber, operational, and AML/CFT-related risks, intensified by the expansion of non-cash transactions, the proliferation of crypto-assets, and the increasing involvement of state and non-state actors in illicit financial activities. These processes exacerbate vulnerabilities in payment security, particularly under conditions of geopolitical instability and hybrid threats. The aim of the study is to theoretically and empirically substantiate the principles of integrating block-chain technology into the architecture of payment security and the AML/CFT framework in order to mitigate emerging risks. The research methodology is based on a combination of systemic and descriptive analysis, systematisation and generalisation, statistical analysis, and economic-mathematical modelling. An autoregressive distributed lag (ARDL) model is employed to assess the impact of regulatory enforcement measures on banks' due diligence in ensuring payment legitimacy, using data from the Ukrainian banking sector. The results demonstrate that payment security is closely dependent on the effectiveness of financial monitoring and regulatory oversight, with enforcement measures exerting a statistically significant short-and long-term effect on the intensity of suspicious transaction reporting. The study establishes that blockchain technology possesses substantial potential to enhance payment security by improving transaction transparency, strengthening AML/CFT controls, and increasing resilience to cyber threats, including those associated with the illicit use of crypto-assets. It is substantiated that the harmonisation of blockchain-based solutions with regulatory principles is a necessary condition for maintaining financial stability in an environment of accelerating digitalisation. Based on the findings, practical recommendations are formulated for integrating blockchain technology into payment security and financial monitoring systems, which may be of relevance for regulators, financial institutions, and policy-makers concerned with strengthening economic and payment security.
+AD  - Odesa Natl Econ Univ, Dept Banking, Odesa, UkraineAD  - Pivdenny Bank PJSC, Analyt & Methodol Support Unit, Odesa, UkraineAD  - Poltava State Agr Univ, Dept Finance Econ Res & Tourism, Poltava, UkraineAD  - Poltava State Agr Univ, Dept Finance Banking & Insurance, Poltava, UkraineAD  - Odesa Natl Econ Univ, Dept Finance, Odesa, UkraineC3  - Ministry of Education & Science of UkraineC3  - Odesa National Economic UniversityC3  - Ministry of Education & Science of UkraineC3  - Poltava State Agrarian University (PSAU)C3  - Ministry of Education & Science of UkraineC3  - Poltava State Agrarian University (PSAU)C3  - Ministry of Education & Science of UkraineC3  - Odesa National Economic UniversityPU  - FINTECHALIANCE
+PI  - Kyiv
+PA  - Highway Kharkivska, bldg 180/21, Kyiv, UKRAINE
+SN  - 2306-4994
+SN  - 2310-8770
+J9  - FINANC CREDIT ACT
+JI  - Financ. Credit Act.
+PY  - 2026
+VL  - 2
+IS  - 67
+SP  - 37
+EP  - 53
+DO  - 10.55643/fcaptp.2.67.2026.5170
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001759062400006
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  2
+Cited Reference Count:  27
+ER  -
+
+TY  - JOUR
+AU  - Wronka, C
+TI  - Money laundering through cryptocurrencies-analysis of the phenomenon and appropriate prevention measures
+T2  - JOURNAL OF MONEY LAUNDERING CONTROL
+LA  - English
+KW  - Bitcoin
+KW  - Anti-money laundering
+KW  - Risk reduction
+KW  - Blockchain
+KW  - Cryptocurrency
+KW  - Darknet
+AB  - Purpose
+   The aim of this paper is to assess the relevance of cryptocurrencies with regard to the money laundering risk on the market and to present widespread money laundering techniques and recognizable patterns of abuse. In addition, this paper aims to find an answer to the question to what extent the measures of the fifth EU Anti-Money Laundering Directive (AMLD) as well as other appropriate preventive measures are sufficient to reduce the money laundering risk in the area of virtual currencies (VC).
+   Design/methodology/approach
+   Firstly, the analysis requires a consideration of the theoretical foundations of money laundering methods, as well as a presentation of the technical foundations of cryptocurrencies and their ecosystem. Secondly, it is discussed to what extent VC are suitable for money laundering, which characteristics enable them to launder money and which new money laundering techniques result from this. In addition, a comparison of different money laundering risk classification is done in relation to VC from the perspective of different actors in the financial market.
+   Findings
+   Owing to their simple electronic storage and transferability, crypto assets pose a concrete risk of money laundering. Their inclusion in the fifth AMLD was therefore a necessary step by the European legislator. However, the question arises to whether the directive and the further preventive measures presented in this paper sufficiently fulfil the objective of reducing the money laundering risk in relation to VC. One positive aspect is the inclusion of the crypto custody business as a financial service in the German Banking Act. According to the definition in Section 1 (1a) sentence 2 no. 6, the offering of wallets is subject to authorization and the offering party becomes an obligated party within the meaning of the Germany Money Laundering Act. From a supervisory point of view, the new licensing requirement is very much welcomed, as the custody of private cryptographic keys entails considerable risks. However, non-custodian wallet providers who do not store the private keys of their users, are not covered. A closer analysis of the amending directive to the fourth EU AMLD reveals that other relevant players in the crypto market, such as mixer and tumbler services, are also not covered.
+   Originality/value
+   It is quite clear that cryptocurrencies and the blockchain technology will continue to accompany one in the coming years. Further credit institutions arising in the market exposed to the described risks will be seen. The paper will therefore present and evaluate possible risk reduction/options for anti-money laundering for new and existing financial institutions.
+AD  - Deloitte GmbH Wirtschaftsprufungsgesell, Frankfurt, GermanyPU  - EMERALD GROUP PUBLISHING LTD
+PI  - BINGLEY
+PA  - HOWARD HOUSE, WAGON LANE, BINGLEY BD16 1WA, W YORKSHIRE, ENGLAND
+SN  - 1758-7808
+SN  - 1368-5201
+J9  - J MONEY LAUND CONTRO
+JI  - J. Money Laund. Control
+DA  - JAN 3
+PY  - 2022
+VL  - 25
+IS  - 1
+SP  - 79
+EP  - 94
+DO  - 10.1108/JMLC-02-2021-0017
+C6  - JUN 2021
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:000662312900001
+N1  - Times Cited in Web of Science Core Collection:  31
+Total Times Cited:  47
+Cited Reference Count:  25
+ER  -
+
+TY  - JOUR
+AU  - Draganidis, S
+TI  - Jurisdictional arbitrage: combatting an inevitable by-product of cryptoasset regulation
+T2  - JOURNAL OF FINANCIAL REGULATION AND COMPLIANCE
+LA  - English
+KW  - Cryptoasset regulation
+KW  - International harmonisation
+KW  - Regulatory arbitrage
+KW  - Regulatory competition
+KW  - Regulatory regimes
+KW  - COMPETITION
+KW  - HARMONIZATION
+KW  - BITCOIN
+AB  - Purpose This paper aims to provide an overview of different issues related to jurisdictional arbitrage found in general regulatory arbitrage literature and their projection to the specific area of cryptoasset regulation. Design/methodology/approach By distinguishing any parallel, analogous and neighbouring concepts, this paper attempts to clarify the notion of jurisdictional arbitrage. By discussing certain aspects and effects of three regulatory regimes, BitLicense, 5th Anti-Money Laundering Directive (AMLD5) and the European Commission's Proposal for a Regulation on Markets in Crypto-assets (MiCa), it makes clear that national/State/regional policymakers have already failed to create arbitrage-proof regulatory frameworks by acting exclusively within their jurisdictional limits. Against this background, this paper discusses briefly regulatory competition and international harmonisation as alternative solutions to inappropriate and ineffective national/regional legislative approaches. Findings Based on a structured theoretical analysis, this paper reaches three important findings. First, academics, international bodies and other commentators use inaccurately the general concept of "regulatory arbitrage" to refer to the specific problem of jurisdictional arbitrage creating in this way an interpretative confusion; second, commentators confuse jurisdictional conflicts with jurisdictional arbitrage; third, the solutions to this regulatory problem can actually be found in its underlying causes. Originality/value To the best of the author's knowledge, this is the first specific-issue paper on jurisdictional arbitrage in the context of cryptoasset regulation and aims to trigger further academic discussion on this evolving phenomenon and inform the development of future cryptoasset regulation combatting this problem.
+AD  - Univ Strathclyde, Law Sch, Glasgow, Lanark, ScotlandC3  - University of StrathclydePU  - EMERALD GROUP PUBLISHING LTD
+PI  - Leeds
+PA  - Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE, ENGLAND
+SN  - 1358-1988
+SN  - 1740-0279
+J9  - J FINANC REGUL COMPL
+JI  - J. Financ. Regul. Compliance
+DA  - MAR 29
+PY  - 2023
+VL  - 31
+IS  - 2
+SP  - 170
+EP  - 185
+DO  - 10.1108/JFRC-02-2022-0013
+C6  - JUL 2022
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:000822795900001
+N1  - Times Cited in Web of Science Core Collection:  12
+Total Times Cited:  20
+Cited Reference Count:  70
+ER  -
+
+TY  - JOUR
+AU  - Van Staden, N
+AU  - Kilian, E
+AU  - Mcintyre, JL
+TI  - A comparative dive into virtual asset legislation in South Africa, Mauritius, Namibia and the UK
+T2  - JOURNAL OF MONEY LAUNDERING CONTROL
+LA  - English
+KW  - Anti-money laundering legislation
+KW  - Crypto asset
+KW  - FATF
+KW  - Mauritius
+KW  - Namibia
+KW  - United Kingdom
+KW  - South Africa
+KW  - Virtual assets
+KW  - Virtual asset service providers
+AB  - PurposeVirtual assets are considered to be particularly susceptible to money laundering. The Financial Action Task Force has established an international regime to address the money laundering risk associated with virtual assets. This study aims to compare the anti-money laundering regimes in South Africa with those of Mauritius, Namibia and the United Kingdom to identify any gaps and areas for improvement in South Africa's regime for virtual assets service providers.Design/methodology/approachA comparative analysis of the anti-money laundering laws for virtual asset service providers in South Africa, Mauritius, Namibia and the United Kingdom was done. A black letter approach was followed by examining the anti-money laundering legislation of said countries with a focus on supervision, licencing, customer due diligence, recordkeeping and suspicious transaction reporting for virtual asset service providers.FindingsIt is recommended that South Africa introduce a distinct law that specifically addresses virtual assets and virtual asset service providers. Also, its range of customer due diligence measures should be broadened to reduce the anonymity of virtual asset holders.Originality/valueIt is essential to regulate virtual asset service providers to mitigate the risk of money laundering associated with these assets. Prior studies have not thoroughly examined the effectiveness of South African legislation in addressing virtual assets and virtual asset service providers.
+AD  - North West Univ, Sch Accounting Sci, Potchefstroom, South AfricaC3  - North West University - South AfricaFU  - Workwell Research Unit at the North-West University
+FX  - The authors would like to thank the Workwell Research Unit at the North-West University for its support in this project, which was completed under the sub-programme ReTORIC (Research and Teaching in Organised & Integrity Crimes).
+PU  - EMERALD GROUP PUBLISHING LTD
+PI  - Leeds
+PA  - Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE, ENGLAND
+SN  - 1758-7808
+SN  - 1368-5201
+J9  - J MONEY LAUND CONTRO
+JI  - J. Money Laund. Control
+DA  - MAR 25
+PY  - 2025
+VL  - 28
+IS  - 7
+SP  - 50
+EP  - 64
+DO  - 10.1108/JMLC-10-2024-0170
+C6  - MAR 2025
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001449348900001
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  50
+ER  -
+
+TY  - JOUR
+AU  - Lekar, A
+AU  - Orobets, K
+AU  - Kutsenko, V
+AU  - Pototskyi, M
+AU  - Kniaziev, S
+TI  - Institutional capacity and the implementation gap: A comparative analysis of anti-money laundering effectiveness in the criminological dimension of economic crimes
+T2  - CADERNOS DE DEREITO ACTUAL
+LA  - English
+KW  - Money Laundering
+KW  - Fatf Standards
+KW  - Implementation Gap
+KW  - Crime Displacement
+KW  - Regulatory Effectiveness
+AB  - This study offers a criminological and comparative analysis of how the state's institutional capacity impacts the effectiveness of anti-corruption mechanisms and to identify ways used by criminal actors to adapt to regulatory pressures. The research is based on a comparative analysis of four jurisdictions: Ukraine, Lithuania, Germany, Singapore. In terms of methodology, the study applies multiple linear regression, clustering and flow modeling to evaluate the law enforcement systems' capacity. Empirical findings show a strong correlation (r = 0.89) between the strengthening of traditional banking supervision and the shift of illicit capital into crypto-assets. It was established that the share of stablecoins in illegal operations reached 84%. As for Ukraine, it demonstrates the highest level of institutional gap (E = 3.6), being associated with wartime risks and procedural inertia. Furthermore, the calculations indicate the loss of up to 82% analytical capacity at the transition stage from financial intelligence to judicial outcomes. Notably, the Singapore model serves as a benchmark (E = 8.5), largely due to its implementation of advanced monitoring technologies. The regression analysis shows a statistically significant relationship (beta = -0.45) between the supervision quality and the volumes of confiscated assets. On the whole, the findings support the need to move beyond the formal reporting models toward risk-based approaches with a strong technological component. The modernization of financial monitoring should include the automation of data exchange in order to tackle up to 68% of delays in registries.
+AD  - State Tax Univ, Dept Financial & Tax Law, Irpin, UkraineAD  - Yaroslav Mudryi Natl Law Univ, Dept Criminal Law Policy, Kharkiv, UkraineAD  - Natl Univ Zaporizhzhia Polytech, Fac Law, Dept Criminal Civil & Int Law, Zaporizhzhia, UkraineAD  - Donetsk State Univ Internal Affairs, Fac Training Specialists Pretrial Invest Bodies Na, Dept Criminal Procedure & Forens, Kropivnitskyi, UkraineAD  - Natl Acad Internal Affairs, Dept Operat Search Act & Natl Secur, Kyiv, UkraineC3  - Ministry of Finance of UkraineC3  - State Tax UniversityC3  - Ministry of Education & Science of UkraineC3  - Yaroslav Mudryi National Law UniversityC3  - Ministry of Education & Science of UkraineC3  - Zaporizhzhia Polytechnic National UniversityPU  - UNIV SANTIAGO COMPOSTELA
+PI  - SANTIAGO DE COMPOSTELA
+PA  - SERVICIO DE PUBLICACIONES E INTERCAMBIO CIENTIFICO, CAMPUS UNIV SUR, SANTIAGO DE COMPOSTELA, 15782, SPAIN
+SN  - 2340-860X
+SN  - 2386-5229
+J9  - CAD DEREITO ACTUAL
+JI  - Cad. Dereito Actual
+PY  - 2026
+IS  - 33
+SP  - 334
+EP  - 354
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001894377000013
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  46
+ER  -
+
+TY  - JOUR
+AU  - Tsiftsis, A
+TI  - Freezing and Confiscation of Cryptocurrencies in Money Laundering Investigations: Procedural Challenges, Comparative Analysis, and Reform Proposals
+T2  - EUROPEAN JOURNAL ON CRIMINAL POLICY AND RESEARCH
+LA  - English
+KW  - Cryptocurrency
+KW  - Money laundering
+KW  - Asset freezing
+KW  - Blockchain forensics
+KW  - Digital evidence
+KW  - Comparative criminal procedure
+KW  - Crypto-assets
+KW  - Freezing and confiscation
+KW  - Criminal procedure
+KW  - Directive (EU) 2024/1260
+KW  - Compelled access
+KW  - Private keys
+KW  - Complementary coupling
+KW  - Asset recovery
+KW  - COMPELLED DECRYPTION
+AB  - The rapid expansion of decentralised financial ecosystems has fundamentally transformed the landscape of money laundering, compelling criminal justice systems to reckon with assets that are pseudonymous, borderless, and technically resistant to traditional enforcement mechanisms. This article examines the legal, procedural, and evidentiary challenges posed by the freezing and confiscation of cryptocurrencies and other digital assets in money laundering investigations, drawing primarily on Greek law while situating it within the evolving European and comparative framework. The analysis advances three original contributions: first, the doctrine of "Complementary Coupling" (Sigma upsilon mu pi lambda eta rho omega mu alpha tau iota kappa eta Sigma upsilon zeta epsilon upsilon xi eta), which resolves the doctrinal relationship between Articles 261 and 265 of the Greek Code of Criminal Procedure when applied to non-custodial wallets, and which is here defended against objections grounded in the principle of legality and strict construction; second, a set of five Daubert-inspired admissibility criteria for blockchain analytics evidence, reframed around the probabilistic and contestable epistemology of on-chain attribution; and third, a set of de lege ferenda proposals, including a draft Article 265A of the Greek Code of Criminal Procedure, with an explicit distinction between proposals that are transferable across jurisdictions and those that depend on the specific architecture of Greek criminal procedure. Through comparative analysis of French, German, British, and American approaches to compelled decryption, asset freezing, and digital forensic evidence - and through documented enforcement case studies - the article identifies both convergent trends and normative divergences. It argues that, while recent EU instruments (MiCA, the Transfer of Funds Regulation, and Directive (EU) 2024/1260) have created an opportunity for principled harmonisation, the persistent migration of illicit value toward decentralised, non-custodial, and privacy-enhancing infrastructures means that regulation alone cannot render the ecosystem fully traceable, and that procedural and constitutional adaptation remains indispensable.
+AD  - Independent Author Publ Revenue AADE, Thessaloniki, GreeceAD  - Democritus Univ Thrace DUTh, Komotini, GreecePU  - SPRINGER
+PI  - DORDRECHT
+PA  - VAN GODEWIJCKSTRAAT 30, 3311 GZ DORDRECHT, NETHERLANDS
+SN  - 0928-1371
+SN  - 1572-9869
+J9  - EUR J CRIM POLICY RE
+JI  - Eur. J. Crim. Policy Res.
+DA  - NOV
+PY  - 2026
+VL  - 32
+IS  - 4
+SP  - 1057
+EP  - 1087
+DO  - 10.1007/s10610-026-09687-8
+C6  - AUG 2026
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001839491000001
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  37
+ER  -
+
+TY  - JOUR
+AU  - Jabbal, D
+AU  - Parameswaran, P
+TI  - Cross-border enforcement of blockchain securities: Jurisdictional arbitrage, regulatory fragmentation, and reform pathways in India's dual regulatory architecture
+T2  - JOURNAL OF FINANCIAL REGULATION AND COMPLIANCE
+LA  - English
+KW  - Blockchain securities
+KW  - Cross-border enforcement
+KW  - Digital asset regulation
+KW  - Jurisdictional arbitrage
+KW  - Token classification
+AB  - Purpose-This paper aims to examine the challenges of cross-border enforcement of blockchain securities within India's dual regulatory architecture comprising mainland securities regulation and the Gujarat International Finance Tec-City (GIFT) City regime. It seeks to identify how jurisdictional arbitrage, regulatory fragmentation and technological decentralisation undermine effective supervision and investor protection. By analysing comparative international models, the study aims to propose coherent legal and institutional reform pathways that balance innovation with enforceable, function-based securities regulation in India's digital asset ecosystem. Design/methodology/approach-This study adopts a doctrinal and comparative legal research methodology. It embarks on a systematic analysis of Indian statutory frameworks governing blockchain securities, including the Securities Contracts (Regulation) Act, 1956, Prevention of Money Laundering Act, 2002, Digital Personal Data Protection Act, 2023 (DPDP) and the International Financial Services Centres Authority (IFSCA) regime, to examine enforcement gaps arising from India's dual regulatory architecture. The research integrates comparative insights from the United States, the European Union Markets in Crypto-Assets (MiCA), Singapore and Japan to assess cross-border enforcement practices and jurisdictional tests. Judicial decisions, regulatory actions and international standards such as the Financial Action Task Force and united nations commission on international trade law (UNCITRAL) are analysed to identify structural arbitrage risks and to develop reform-orientated, function-based enforcement pathways suitable for India's evolving digital asset ecosystem. Findings-From the study, it is evident that the lack of a harmonised legal definition of blockchain securities in India, coupled with the dual enforcement regime between the Securities Exchange Board of India (SEBI) and IFSCA, creates significant opportunities for regulatory arbitrage. When the authors compare various locations, jurisdictions that categorise locations based on activities, have coordinated supervision and have specialised enforcement agencies are more effective at regulating. The study also indicates that Decentralised Autonomous Organisation models, data protection constraints under the DPDP Act and the slow mutual legal assistance treaty (MLAT) process hinder cross-border enforcement, investor protection and increase the ease of regulatory evasion through GIFT City structures. Research limitations/implications-The research is limited to the doctrinal and comparative examination and does not involve the integration of empirical enforcement information or stakeholder interviews. The acceleration of developments in the regulatory space related to digital assets may have an impact on the sustainability of specific legal observations. However, the research has important policy implications, emphasising the need for a unified statutory framework, improved inter-regulatory coordination and simplified cross-border cooperation mechanisms to ensure enforcement while upholding innovation-driven regulatory policies in India. Practical implications-The results provide useful insights for policymakers by identifying ways to address jurisdictional arbitrage in the regulation of blockchain securities. They support the use of function-based token classification, improved SEBI-IFSCA cooperation and the speedy development of cross-border enforcement frameworks.
+   For industry players, the research helps to provide clarity on regulatory requirements related to licencing, governance, data protection and anti-money laundering, which can help with risk management and facilitate sustainable innovation in the Indian digital asset space. Social implications-Well-regulated blockchain securities improve investor confidence, reduce financial fraud and protect retail participants from international wrongdoing. The proposed regulatory reforms help improve financial market transparency and stability by filling the enforcement and regulatory arbitrage gaps. Improved regulation also helps to improve public confidence in new financial technologies. This is crucial for public participation in digital markets, as financial innovation should not undermine societal values. Originality/value-This paper adds original value to the existing body of knowledge by examining the cross-border enforcement of blockchain securities from the point of view of the dual regulatory system in India, which is an area that has not been fully explored by existing scholarship. The paper presents a reform-focused framework that combines functional token categorisation, harmonised oversight and fast-track cross-border cooperation, thus providing a context-appropriate yet universally valid paradigm for the regulation of digital securities.
+AD  - Natl Law Univ Odisha, Cuttack, IndiaPU  - EMERALD GROUP PUBLISHING LTD
+PI  - Leeds
+PA  - Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE, ENGLAND
+SN  - 1358-1988
+SN  - 1740-0279
+J9  - J FINANC REGUL COMPL
+JI  - J. Financ. Regul. Compliance
+DA  - 2026 SEP 15
+PY  - 2026
+DO  - 10.1108/JFRC-02-2026-0061
+C6  - SEP 2026
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001875243400001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  123
+ER  -
+
+TY  - JOUR
+AU  - Von Hafe, F
+AU  - Wagle, Y
+AU  - Guede-Fernández, F
+AU  - Giordano, AP
+AU  - Silva, L
+AU  - Azevedo, S
+TI  - Legal frameworks for blockchain applications: a comparative study with implications for innovation in Europe
+T2  - FRONTIERS IN BLOCKCHAIN
+LA  - English
+KW  - blockchain
+KW  - legal governance
+KW  - market regulation
+KW  - decentralized finance (DeFi)
+KW  - comparative law
+KW  - digital asset regulation
+AB  - Introduction The decentralised nature of blockchain technology challenges traditional legal frameworks, creating regulatory gaps in asset classification, taxation, and consumer protection. In Europe, divergent approaches, from specialised blockchain laws to adaptations of general financial legislation, hinder cross-border deployment and limit blockchain's potential. These disparities make compliance difficult for firms and increase the risks for consumers. This study compares blockchain regulations across six European geographies: Switzerland, Liechtenstein, and Malta (blockchain-specialised regulators) versus the European Union (EU), Estonia, and Portugal (generalist regulators) to map key divergences in legal maturity, asset classification, taxation, anti-money laundering/know-your-customer enforcement, and supervisory structures. A secondary objective is to evaluate how these differences impact the scalability of innovation.Methods This study compares blockchain regulations across six European jurisdictions through a three-phase analysis. The scoping phase identified five regulatory themes and selected geographies based on maturity, innovation, and economic specialisation. Primary legal texts and policy data (2020-2025) were analysed to map convergences and divergences between blockchain-specialised and generalist regulators.Results The comparison reveals differences: blockchain-specialised geographies have dedicated Distributed Ledger Technology laws, centralised oversight, and crypto-friendly tax regimes; for example, Switzerland exempts private capital gains, and Malta offers Value Added Tax exemptions. In contrast, generalist regulators, such as the EU's Markets in Crypto-Assets Regulation (MiCA), which theoretically harmonise rules, face inconsistent enforcement across member states. Meanwhile, Portugal's tax exemptions and Estonia's rigid capital requirements create opposing market incentives. Only Liechtenstein's Blockchain Act comprehensively regulates Decentralised Finance, whereas other geographies either adapt existing financial regulations or do not regulate it. NFTs face fragmented treatment, are excluded under MiCA, classified as securities in Estonia, and left to case-by-case analysis in Switzerland, which contributes to market uncertainty.Discussion This study reveals a tension in blockchain governance: specialised geographies demonstrate that comprehensive, tailored frameworks foster mature ecosystems. Conversely, generalist approaches struggle with fragmentation, as seen in MiCA's uneven enforcement and Estonia's restrictive licensing. Yet, regulatory ambiguity carries paradoxical benefits; Portugal's minimal rules and the EU's transitional gaps have also fueled competitive innovation. For policymakers, these results underscore the importance of striking a balance between oversight and flexibility to foster and scale up innovation.
+AD  - Value Hlth CoLAB, Lisbon, PortugalAD  - Univ NOVA Lisboa, Fac Ciencias Med, Comprehens Hlth Res Ctr, Lisbon, PortugalAD  - Univ NOVA Lisboa, Nova Sch Business & Econ, Carcavelos, PortugalAD  - NOVA Sch Sci & Technol, LIBPhys Lab Instrumentat Biomed Engn & Radiat Phys, Caparica, PortugalAD  - CUBE CATOLICA LISBON Res Unit Business & Econ, Lisbon, PortugalAD  - Exeedme, Braga, PortugalAD  - Univ Lisbon, CEG IST, Inst Super Tecn, Lisbon, PortugalC3  - Universidade Nova de LisboaC3  - Universidade Nova de LisboaC3  - Hospital de BragaC3  - Universidade de LisboaFU  - Blockchain Agenda [51]; European Union (EU) under the framework of Next Generation EU Program; Portuguese Recovery and Resilience Program (PPR) [02/C05-i01.01/2022]; Portuguese Republic; Project Blockchain. PT-Decentralize Portugal
+FX  - The author(s) declare that financial support was received for the research and/or publication of this article. This work was financially supported by Project Blockchain. PT-Decentralize Portugal with Blockchain Agenda, (Project no 51), WP4: Sports, Leisure, and Culture, Call no 02/C05-i01.01/2022, funded by the Portuguese Recovery and Resilience Program (PPR), The Portuguese Republic and The European Union (EU) under the framework of Next Generation EU Program.
+PU  - FRONTIERS MEDIA SA
+PI  - LAUSANNE
+PA  - AVENUE DU TRIBUNAL FEDERAL 34, LAUSANNE, CH-1015, SWITZERLAND
+SN  - 2624-7852
+J9  - FRONT BLOCKCHAIN
+JI  - Front. Blockchain
+DA  - AUG 6
+PY  - 2025
+VL  - 8
+C7  - 1655230
+DO  - 10.3389/fbloc.2025.1655230
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001553160000001
+N1  - Times Cited in Web of Science Core Collection:  6
+Total Times Cited:  8
+Cited Reference Count:  110
+ER  -
+
+TY  - JOUR
+AU  - Borovyk, A
+AU  - Poliushko, A
+AU  - Lukashuk, A
+TI  - CRYPTOASSETS, MONEY LAUNDERING AND CRIMINAL LIABILITY: ECONOMIC AND LEGAL CHALLENGES OF THE DIGITAL FINANCIAL SYSTEM
+T2  - BALTIC JOURNAL OF ECONOMIC STUDIES
+LA  - English
+KW  - cryptoassets
+KW  - money laundering
+KW  - criminal liability
+KW  - digital financial system
+KW  - financial monitoring
+KW  - blockchain FATF
+KW  - MiCA
+AB  - The present article provides a comprehensive economic and legal analysis of the use of cryptoassets in mechanisms for the legalisation (laundering) of proceeds of crime. In addition, it examines the specific features of criminal-law responses to such practices within the digital financial system. The study's relevance is determined by the rapid expansion of the global cryptoasset market, the growth in the volume of illicit cryptocurrency transactions, and the increasing use of stablecoins, P2P and OTC channels, cryptocurrency mixers, and other technologies in schemes designed to transfer and conceal criminal proceeds. It is also determined by the need to adapt national financial monitoring and criminal justice systems to the technological transformation of financial relations. The purpose of the study is fourfold: to identify the economic mechanisms through which cryptoassets are used for money laundering; to assess the applicability of Article 209 of the Criminal Code of Ukraine to digital forms of economic value; to pinpoint the primary challenges of criminal law qualification and evidentiary assessment; and to provide recommendations for enhancing the national economic and legal mechanisms for combating illicit financial flows in the digital environment. The study establishes that, while cryptoassets do not alter the economic essence of money laundering, they do significantly transform the architecture of the financial trail. This is achieved by increasing transactional complexity, fragmenting financial flows, enabling the repeated conversion of digital value and combining decentralised and traditional financial infrastructures. It is argued that the current wording of Article 209 of the Criminal Code of Ukraine is sufficiently technology-neutral to encompass transactions involving cryptoassets. However, the main challenges lie in establishing the link between a digital asset and a predicate criminal offence, identifying the beneficial or actual controller of the asset, proving that the individual is aware of its criminal origin, and ensuring effective procedural control over virtual assets. The study also shows that the FATF's standards and the European Union's regulatory framework provide the conceptual basis for integrating crypto assets into the wider system of risk-based AML/CFT regulation. The study's scientific novelty lies in substantiating an integrated model of economic and legal counteraction to money laundering involving cryptoassets. This model incorporates technology-neutral criminal law, specialised criminal procedural mechanisms for dealing with digital assets, risk-based financial monitoring, blockchain analytics and international co-operation. The findings have the potential to improve law enforcement practice under Article 209 of the Criminal Code of Ukraine by developing procedures for the detection, seizure, custody, valuation and confiscation of cryptoassets. They could also strengthen the analytical capacity of financial intelligence and criminal justice authorities and harmonise national regulation with FATF standards and European Union law.
+AD  - Private Inst Sci Inst Publ Law, Kyiv, UkrainePU  - Baltija Publishing
+PI  - Riga
+PA  - Valdeku str. 62-156, Riga, Latvia, Riga, LATVIA
+SN  - 2256-0742
+SN  - 2256-0963
+J9  - BALT J ECON STUD
+JI  - Balt. J. Econ. Stud.
+PY  - 2026
+VL  - 12
+IS  - 5
+SP  - 110
+EP  - 123
+DO  - 10.30525/2256-0742/2026-12-5-110-123
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001922382900011
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  29
+ER  -
+
+TY  - CPAPER
+AU  - Tronnier, F
+ED  - Friedewald, M
+ED  - Schiffner, S
+ED  - Krenn, S
+TI  - Privacy in Payment in the Age of Central Bank Digital Currency
+T2  - PRIVACY AND IDENTITY MANAGEMENT
+LA  - English
+CP  - 15th IFIP Summer School on International Summer School on Privacy and Identity Management
+KW  - Privacy
+KW  - Payment
+KW  - Central bank digital currency
+KW  - CBDC
+KW  - Cryptocurrency
+AB  - In academia and at central banks, central bank digital currency (CBDC) is increasingly being researched due to the continuous decline in cash payments and the emergence of private stablecoins such as Libra. While CBDC offers various advantages for central banks, sensitive transaction and holdings data of individuals and users need to be protected. This paper analyses how privacy in payment is being discussed in CBDC related literature and pilot projects of central banks. Central banks rarely identify privacy as a key requirement in the development and implementation of a CBDC. Instead, anonymity is seen as one possible feature of a CBDC that could hinder know-your-customer (KYC) and anti-money laundering (AML) compliance of banks. In pilot projects, different techniques and solutions have been proposed to achieve varying levels of privacy for users. A comprehensive framework on how best to achieve privacy in retail CBDC is needed. Such a framework should consider the differing underlying design aspects of a CBDC and the use cases for which the CBDC is to be developed.
+AD  - Goethe Univ Frankfurt, Frankfurt, GermanyC3  - Goethe University FrankfurtPU  - SPRINGER INTERNATIONAL PUBLISHING AG
+PI  - CHAM
+PA  - GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN  - 1868-4238
+SN  - 1868-422X
+SN  - 978-3-030-72465-8
+SN  - 978-3-030-72467-2
+SN  - 978-3-030-72464-1
+J9  - IFIP ADV INF COMM TE
+PY  - 2021
+VL  - 619
+SP  - 96
+EP  - 114
+DO  - 10.1007/978-3-030-72465-8_6
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:001565552800006
+N1  - Times Cited in Web of Science Core Collection:  15
+Total Times Cited:  21
+Cited Reference Count:  55
+ER  -
+
+TY  - JOUR
+AU  - Park, K
+AU  - Youm, HY
+TI  - Proposal of a Service Model for Blockchain-Based Security Tokens
+T2  - BIG DATA AND COGNITIVE COMPUTING
+LA  - English
+KW  - blockchain
+KW  - security token
+KW  - asset tokenization
+KW  - investment
+KW  - anti-money laundering
+KW  - exchange
+KW  - trade
+KW  - custody
+KW  - asset-backed token
+AB  - The volume of the asset investment and trading market can be expanded through the issuance and management of blockchain-based security tokens that logically divide the value of assets and guarantee ownership. This paper proposes a service model to solve a problem with the existing investment service model, identifies security threats to the service model, and specifies security requirements countering the identified security threats for privacy protection and anti-money laundering (AML) involving security tokens. The identified security threats and specified security requirements should be taken into consideration when implementing the proposed service model. The proposed service model allows users to invest in tokenized tangible and intangible assets and trade in blockchain-based security tokens. This paper discusses considerations to prevent excessive regulation and market monopoly in the issuance of and trading in security tokens when implementing the proposed service model and concludes with future works.
+AD  - Seoul Univ Foreign Studies, AI & Blockchain Res Ctr, Seoul 60745, South KoreaAD  - Soonchunhyang Univ, Dept Informat Secur Engn, Asan 31538, South KoreaC3  - Soonchunhyang UniversityFU  - IITP (Institute of Information & Communications Technology Planning Evaluation); MSIT (the Ministry of Science) [2021-0-00112]
+FX  - This research was implemented as part of the project "Standardization Lab. for Next-generation Cybersecurity" (Project Number: 2021-0-00112) supported by MSIT (the Ministry of Science and ICT) and IITP (Institute of Information & Communications Technology Planning & Evaluation).
+PU  - MDPI
+PI  - BASEL
+PA  - ST ALBAN-ANLAGE 66, CH-4052 BASEL, SWITZERLAND
+SN  - 2504-2289
+J9  - BIG DATA COGN COMPUT
+JI  - Big Data Cogn. Comput.
+DA  - MAR
+PY  - 2024
+VL  - 8
+IS  - 3
+C7  - 30
+DO  - 10.3390/bdcc8030030
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001191512600001
+N1  - Times Cited in Web of Science Core Collection:  3
+Total Times Cited:  5
+Cited Reference Count:  23
+ER  -
+
+TY  - JOUR
+AU  - Lai, RR
+AU  - Lin, WL
+AU  - Ding, L
+TI  - Private governance under AML regulation: contract enforcement and self-policing in China's stablecoin OTC market
+T2  - TRENDS IN ORGANIZED CRIME
+LA  - English
+KW  - Anti-money-laundering
+KW  - Cryptocurrency
+KW  - Private governance
+KW  - Self-policing
+KW  - Stablecoins
+KW  - LEGAL-SYSTEM
+KW  - REPUTATION
+KW  - COOPERATION
+AB  - This article asks how extralegal markets survive, adapt, and continue expanding under active state interference, focusing on China's stablecoin over-the-counter market before and after the 2020 anti-money-laundering crackdown. Drawing on 48 semi-structured interviews, 525 court decisions, and an extensive-form screening game, it examines how dealers manage contractual opportunism and legal risk despite formal prohibitions on fiat-to-crypto exchange. The study finds that campaign-style enforcement did not suppress private governance but reconfigured it. Specifically, platform escrow declined following the crackdown, while reputation systems, offline transactions, and dealer networks became more important for enforcing contracts. It further shows that intensified enforcement induced dealers to adopt a two-tier screening regime based on know-your-customer checks and fund-lockup periods, with risk-based premiums helping separate legitimate from illicit clients. These findings extend private-governance theory from settings of weak state capacity to active state interference and show how actors often implicated in laundering can become de facto regulatory intermediaries through bottom-up self-policing.
+AD  - Sun Yat sen Univ, Sch Law, 132 Waihuandong Rd, Guangzhou 510006, Peoples R ChinaC3  - Sun Yat Sen UniversityFU  - Ministry of Justice of the People's Republic of China [25SFB2015]
+FX  - This work was supported by the Rule of Law Development and Legal Theory Research Project supported by the Ministry of Justice of the People's Republic of China (No. 25SFB2015).
+PU  - SPRINGER
+PI  - NEW YORK
+PA  - ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+SN  - 1084-4791
+SN  - 1936-4830
+J9  - TRENDS ORGAN CRIME
+JI  - Trends Organ. Crime
+DA  - 2026 SEP 9
+PY  - 2026
+DO  - 10.1007/s12117-026-09618-3
+C6  - SEP 2026
+WE  - Social Science Citation Index (SSCI)AN  - WOS:001871199400001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  54
+ER  -
+
+TY  - JOUR
+AU  - Minto, A
+AU  - Kosse, A
+AU  - Shirakami, T
+AU  - Wierts, P
+TI  - From cash to crypto: towards a consistent regulatory approach to illicit payments
+T2  - CAPITAL MARKETS LAW JOURNAL
+LA  - English
+AB  - The rapid evolution of cryptoassets, including stablecoins, and the potential introduction of a retail central bank digital currency, has prompted regulators to revisit anti-money laundering and combating the financing of terrorism (AML/CFT) frameworks for payment instruments. This article develops a conceptual framework for evaluating how AML/CFT rules may affect payment instrument choice. It focuses on the role of intermediaries, privacy-integrity trade-offs, and the risk of regulatory arbitrage. The evolution of the European Union's regulatory framework is used as the principal case study due to its comprehensive scope. With a series of regulatory reforms, it addresses a wide range of payment instruments, including cash, e-money, commercial bank deposits, cryptoassets and the proposed digital euro within a single regulatory framework. This article argues that uneven AML/CFT requirements across payment instruments may incentivize shifts between payment instruments-a possible 'waterbed effect'-which warrants further empirical analysis. Lessons from the case study also underscore the unique challenges posed by self-hosted cryptoasset wallets, as they raise questions about technical traceability, legal enforceability, and the effectiveness of supervision. The article concludes that a consistent AML/CFT approach ideally combines overarching principles ('lex generalis') with tailored instrument-specific measures ('lex specialis'), while remaining flexible enough to adapt to future innovations.
+AD  - Ca Foscari Univ Venice, Venice, ItalyAD  - Univ Stavanger, Stavanger, NorwayAD  - Bank Int Settlements, Comm Payments & Market Infrastruct, Geneva, SwitzerlandC3  - Universita Ca Foscari VeneziaC3  - Universitetet i StavangerC3  - Bank for International Settlements (BIS)PU  - OXFORD UNIV PRESS
+PI  - OXFORD
+PA  - GREAT CLARENDON ST, OXFORD OX2 6DP, ENGLAND
+SN  - 1750-7219
+SN  - 1750-7227
+J9  - CAP MARK LAW J
+JI  - Cap. Mark. Law J.
+DA  - DEC
+PY  - 2026
+VL  - 21
+IS  - 4
+C7  - kmag025
+DO  - 10.1093/cmlj/kmag025
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001924610400001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  26
+ER  -
+
+TY  - CPAPER
+AU  - You, SW
+AU  - Kuehlkamp, A
+AU  - Nabrzyski, J
+ED  - Haslhofer, B
+ED  - Xu, J
+ED  - Victor, F
+ED  - Bartoletti, M
+ED  - Bracciali, A
+ED  - Matsuura, K
+ED  - Nabrzyski, J
+ED  - Estrada-Galinanes, V
+ED  - Tessone, C
+ED  - Budurushi, J
+ED  - Marky, K
+TI  - Hybrid Stabilization Protocol for Cross-Chain Digital Assets Using Adaptor Signatures and AI-Driven Arbitrage
+T2  - FINANCIAL CRYPTOGRAPHY AND DATA SECURITY. FC 2025 INTERNATIONAL WORKSHOPS, CODECFIN, FINTEACHIN, VOTING, PT II
+LA  - English
+CP  - 29th International Conference on Financial Cryptography and Data Security-FC-Annual
+KW  - DeFi
+KW  - Stablecoin
+KW  - Interoperability
+KW  - Governance
+KW  - Atomic Swaps
+KW  - AdaptorSignatures
+AB  - Stablecoins face an unresolved trilemma of balancing decentralization, stability, and regulatory compliance. We present a hybrid stabilization protocol that combines crypto-collateralized reserves, algorithmic futures contracts, and cross-chain liquidity pools to achieve robust price adherence while preserving user privacy. At its core, the protocol introduces stabilization futures contracts (SFCs), non-collateralized derivatives that programmatically incentivize third-party arbitrageurs to counteract price deviations via adaptor signature atomic swaps. Autonomous AI agents optimize delta hedging across decentralized exchanges (DEXs), while zkSNARKs prove compliance with anti-money laundering (AML) regulations without exposing identities or transaction details. Our cryptographic design reduces cross-chain liquidity concentration (Herfindahl-Hirschman Index: 2,400 vs. 4,900 in single-chain systems) and ensures atomicity under standard cryptographic assumptions. The protocols layered architectureencompassing incentive-compatible SFCs, AI-driven market making, and zero-knowledge regulatory proofsprovides a blueprint for next-generation decentralized financial infrastructure.
+AD  - Univ Notre Dame, South Bend, IN 46556 USAC3  - University of Notre DamePU  - SPRINGER INTERNATIONAL PUBLISHING AG
+PI  - CHAM
+PA  - GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN  - 0302-9743
+SN  - 1611-3349
+SN  - 978-3-032-00495-6
+SN  - 978-3-032-00494-9
+J9  - LECT NOTES COMPUT SC
+PY  - 2026
+VL  - 15754
+SP  - 138
+EP  - 161
+DO  - 10.1007/978-3-032-00495-6_8
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:001717058700008
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  37
+ER  -
+
+TY  - JOUR
+AU  - Lim, JH
+AU  - Noh, G
+AU  - Chun, JY
+AU  - Jeong, IR
+TI  - PASTEL-Privacy-Preserving Auditable Stablecoin With TraceablE Ledger
+T2  - IEEE ACCESS
+LA  - English
+KW  - Auditability
+KW  - blockchain
+KW  - privacy-preserving payment
+KW  - regulatory compliance
+KW  - stablecoin
+KW  - zero-knowledge proof
+AB  - Stablecoins have become essential infrastructure in the digital payment ecosystem, yet existing designs fail to simultaneously achieve transaction privacy and regulatory compliance. Privacy-preserving cryptocurrencies such as Zcash effectively conceal transaction details but lack the auditability required by Anti-Money Laundering (AML) and Countering the Financing of Terrorism (CFT) regulations. In this paper, we propose PASTEL, a Privacy-preserving Auditable Stablecoin with TraceablE Ledger. PASTEL is a UTXO-based stablecoin on smart contract platforms that achieves dual-layer regulatory compliance-transaction-level compliance such as transfer limits, and issuer-level compliance of the reserve-supply invariant-while preserving transaction privacy: senders, receivers, and amounts are concealed, and transactions remain unlinkable. We propose a selective tracing mechanism that enables authorized auditors to perform both origin and usage tracing of suspicious transactions at constant cost per hop, without compromising honest users' privacy. We also newly introduce a coin-level blacklisting mechanism that freezes only the tainted coins traceable from a suspicious transaction, rather than the user's identity, preserving the privacy and assets of honest users. We formalize the security model and prove that PASTEL satisfies balance, transaction anonymity, non-malleability, and traceability under standard cryptographic assumptions. We implement PASTEL end-to-end, including a smart-contract deployment on an Ethereum testnet, and evaluate its gas costs, latency, and throughput.
+AD  - Korea Univ, Grad Sch Cybersecur, Seoul 02841, South KoreaAD  - Seoul Cyber Univ, Dept Big Data & Informat Secur, Seoul 01133, South KoreaAD  - Seoul Cyber Univ, Dept Appl Math & Stat, Seoul 01133, South KoreaC3  - Korea UniversityFU  - Institute of Information and Communications Technology Planning and Evaluation (IITP) - Korean Government [Ministry of Science and ICT (MSIT)] [RS-2024-00460321]; Korea Internet & Security Agency (KISA) - Korean Government [Personal Information Protection Commission (PIPC)] [2780000036]; Korea University Grant
+FX  - This work was supported in part by the Institute of Information and Communications Technology Planning and Evaluation (IITP) grant funded by Korean Government [Ministry of Science and ICT (MSIT)] (Development of Digital Asset Transaction Tracking Technology to Prevent Malicious Financial Conduct in the Digital Asset Market) under Grant RS-2024-00460321, and in part by Korea Internet & Security Agency (KISA) grant funded by Korean Government [Personal Information Protection Commission (PIPC)] (Master's and Doctoral Program for Advanced Talent Development in Personal Data Protection and Responsible Use) under Grant 2780000036; and in part by Korea University Grant.
+PU  - IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC
+PI  - PISCATAWAY
+PA  - 445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA
+SN  - 2169-3536
+J9  - IEEE ACCESS
+JI  - IEEE Access
+PY  - 2026
+VL  - 14
+SP  - 185976
+EP  - 185991
+DO  - 10.1109/ACCESS.2026.3754042
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:001951053700042
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  51
+ER  -
+
+TY  - JOUR
+AU  - Dias, F
+AU  - Bretones, L
+TI  - Managing risk and novelty in nascent markets: an overview of the regulation of digital assets, smart contracting, tokenisation and legaltech in Brazil
+T2  - TALTECH JOURNAL OF EUROPEAN STUDIES
+LA  - English
+KW  - automation
+KW  - digital assets
+KW  - DLT
+KW  - regulatory governance
+KW  - smart contracts
+KW  - tokenisation
+AB  - Blockchain technology has become a transformative force in the global digital economy, redefining transactional architecture through decentralisation, immutability and transparency. In Brazil, this innovation has progressed beyond niche adoption to influence institutional frameworks, regulatory strategies and contractual practices. Central to this evolution are tokenisation and smart contracts, which introduce new possibilities for fractional ownership, liquidity and automated performance. Brazil's regulatory approach is technology-neutral and functional, ensuring that the legal nature of an underlying asset determines applicable rules. Tokens representing securities fall under the Securities and Exchange Commission's oversight, while non-security virtual assets are governed by Law No. 14,478/2022 and forthcoming Central Bank resolutions, which impose stringent operational as well as anti-money laundering and combatting the financing of terrorism (AML/ CFT) requirements on virtual asset service providers. The Central Bank of Brazil's Drex project, a tokenised version of the Brazilian Real, exemplifies this commitment to modernising financial infrastructure. Smart contracts, recognised under the Civil Code's principle of freedom of form, promise efficiency and certainty but raise complex questions regarding their enforceability and the need for judicial intervention. Tokenisation of real-world assets such as real estate and commodities remains subject to substantive private law and official registration systems. This article highlights how Brazil reconciles cutting-edge automation with established legal doctrines, positioning itself as a leader in the global digital asset ecosystem.
+AD  - Slaughter & May, One Bunhill Row, London EC1Y 8YY, EnglandAD  - SAFS, Pinheiro Neto Advogados, Qd 2,Bloco B, Brasilia, BrazilPU  - Paradigm Publishing Services-De Gruyter Brill Sp Zoo
+PI  - Warsaw
+PA  - ul Nowogrodzka 4/3, Warsaw, POLAND
+SN  - 2674-4600
+SN  - 2674-4619
+J9  - TALTECH J EUR STUD
+JI  - TalTech J. Eur. Stud.
+DA  - JUN 1
+PY  - 2026
+VL  - 16
+IS  - 1
+SP  - 200
+EP  - 228
+DO  - 10.2478/bjes-2026-0010
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001805843000002
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  42
+ER  -
+
+TY  - CPAPER
+AU  - Ferretti, S
+AU  - D'Angelo, G
+AU  - Ghini, V
+A1  - ACM
+TI  - On the Use of Heterogeneous Graph Neural Networks for Detecting Malicious Activities: a Case Study with Cryptocurrencies
+T2  - PROCEEDINGS OF THE 2024 WORKSHOP ON OPEN CHALLENGES IN ONLINE SOCIAL NETWORKS, OASIS 2024
+LA  - English
+CP  - Conference on Open Challenges in Online Social Media (OASIS)
+KW  - Graph Neural Networks
+KW  - Heterogeneous Graphs
+KW  - Blockchain
+KW  - Anti Money Laundering
+AB  - This paper presents a study on the application of Heterogeneous Graph Neural Networks (HGNNs) for enhancing the security of complex social systems by identifying illicit and malicious behaviors. We focus on digital asset tokenization, a key component in the construction of many innovative social services, with the aim of classifying token exchanges and identifying illicit activities. Utilizing the Elliptic++ dataset, we demonstrate the efficacy of HGNNs in identifying illicit activities in token-based exchanging applications. In particular, we evaluate four different HGNN architectures, i.e. Heterogeneous GAT, Heterogeneous SAGE, HGT (Heterogeneous Graph Transformer), and HAN (Heterogeneous Attention Network). Our results underscore the importance of characterizing and describing interactions in these complex systems, both for studying the system dynamics and for activating mechanisms to cope with cybersecurity issues, like misuses and usurpation of resources in social systems.
+AD  - Univ Urbino, Dept Pure & Appl Sci, Urbino, ItalyAD  - Univ Bologna, Dept Comp Sci & Engn, Bologna, ItalyC3  - University of UrbinoC3  - University of BolognaFU  - European Union-NextGenerationEU [2022N2NH42, CUP: H53D23003570006]
+FX  - This work is partially supported by the European Union-NextGenerationEU within the framework of PNRR Mission 4 -Component 2 - Investment 1.1 under the Italian Ministry of University and Research (MUR) programme "PRIN 2022" -grant number 2022N2NH42 SmartShires - CUP: H53D23003570006.
+PU  - ASSOC COMPUTING MACHINERY
+PI  - NEW YORK
+PA  - 1601 Broadway, 10th Floor, NEW YORK, NY, UNITED STATES
+SN  - 979-8-4007-1082-7
+PY  - 2024
+SP  - 33
+EP  - 40
+DO  - 10.1145/3677117.3685009
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)WE  - Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)AN  - WOS:001324615300005
+N1  - Times Cited in Web of Science Core Collection:  3
+Total Times Cited:  5
+Cited Reference Count:  24
+ER  -
+
+TY  - CPAPER
+AU  - Chinnasamy, P
+AU  - Kiransuryakumar, K
+AU  - Shreyaas, S
+AU  - Balaji, SSK
+AU  - Naidu, GT
+ED  - Senjyu, T
+ED  - Mahmud, M
+ED  - Joshi, A
+TI  - Architectural Design and Implementation of INGRION: Innovating Financial Transactions through Blockchain Technology
+T2  - SMART TRENDS IN COMPUTING AND COMMUNICATIONS, SMARTCOM 2026, VOL 6
+LA  - English
+CP  - 10th International Conference on Smart Trends in Computing and Communications-SmartCom
+KW  - Blockchain
+KW  - Tokenized Shares
+KW  - Decentralized Finance (DeFi)
+KW  - Smart Contracts
+KW  - IPO Automation
+KW  - Tying in KYC
+KW  - Stablecoin Transactions
+KW  - Regulatory Compliance
+KW  - Capital market efficiency
+KW  - Secure Financial Systems
+AB  - A lack of transparency, slow processing, and high fees are some of the issues with the traditional finance market. INGRION solves these problems by putting blockchain technology, tokenized shares, and up-to-date regulatory compliance together with DeFi lending in one of its packages. This paper describes about how INGRION was designed and implemented. It automates IPO and FPO, builds on native contracts, incorporates KYC, orchestrates collateral of the share in a tokenized access, and transacts with stablecoins. The system offers transparent, efficient and safe financial transactions. Findings indicate that INGRION has the potential to secure the data of investors, greatly enhance the performance of capital markets, and provide real-time capabilities to the regulators to have policy enforcement. Ingrion is statistically proved to be a high performance network than bitcoin and Ethereum.
+AD  - Kalasalingam Acad Res & Educ, Sch Comp, Dept Comp Sci & Engn, Virudunagar, Tamil Nadu, IndiaC3  - Kalasalingam Academy of Research & EducationPU  - SPRINGER INTERNATIONAL PUBLISHING AG
+PI  - CHAM
+PA  - GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN  - 2367-3370
+SN  - 2367-3389
+SN  - 978-3-032-28293-4
+SN  - 978-3-032-28292-7
+J9  - LECT NOTE NETW SYST
+PY  - 2026
+VL  - 2018
+SP  - 160
+EP  - 169
+DO  - 10.1007/978-3-032-28293-4_16
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:001850342800016
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  15
+ER  -
+
+TY  - JOUR
+AU  - Chehade, I
+AU  - Merhi, A
+AU  - Alqaralleh, H
+AU  - Baalbaki, C
+TI  - Tokenized remittance governance in Lebanon's financial crisis: a compliance-by-design framework
+T2  - DIGITAL POLICY REGULATION AND GOVERNANCE
+LA  - English
+KW  - Tokenized remittances
+KW  - Digital governance
+KW  - Stablecoins
+KW  - Compliance-by-design
+KW  - Digital financial regulation
+KW  - Lebanon
+KW  - MiCA
+KW  - SYSTEMS
+KW  - SCIENCE
+AB  - Purpose - This study aims to examine how tokenized remittance infrastructure can be governed in crisis-affected economies where domestic financial institutions have lost credibility. Existing studies often examine cryptocurrencies, stablecoins and Central Bank Digital Currencies (CBDCs) as separate instruments, with less attention to how remittance-focused tokenization can be governed under crisis conditions. Focusing on Lebanon, the study develops a compliance-by-design framework built around CedarWave (CDW), a USD-indexed payment token and CedarSave (CDS), a micro-savings token linked to balance retention and liquidity recycling. Design/methodology/approach - The study adopts a qualitative, design-oriented approach combining comparative case analysis, regulatory mapping and Design Science Research (DSR), structured around four explicit research questions and a formal DSR artifact-evaluation cycle. It compares cryptocurrency, stablecoin and CBDC experiences in selected crisis or weak-institution contexts and uses these insights to develop and conceptually evaluate a Lebanon-specific tokenized remittance model. The evaluation is scenario-based and conceptual rather than empirical; no field pilot, expert validation or quantitative simulation was conducted. Findings - The analysis shows that unregulated cryptocurrencies reveal demand for alternatives to failed financial channels but remain constrained by volatility, informality, consumer-protection concerns and compliance risks. CBDC-based approaches face trust, usability and implementation barriers in weak-institution environments. Regulated stablecoin-based models offer a more practical intermediate pathway, provided they are supported by credible reserves, redemption rights, AML/KYC controls, consumer protection and external regulatory anchoring. These findings are design propositions derived from comparative and conceptual analysis rather than demonstrated empirical results. Originality/value - The study's contribution is modest and specific rather than broad: it applies and synthesizes established stablecoin-governance and compliance-by-design concepts, which are not novel in themselves, to a Lebanon-specific remittance-corridor problem, and it separates payment stability from savings incentives through an explicit dual-token design. The originality lies in the Lebanon-specific regulatory anchoring logic and the remittance-corridor governance model, not in the underlying token architecture, which resembles existing regulated stablecoin-plus-governance-token designs. The study contributes to digital policy, regulation and governance research by reframing remittances as governed payment infrastructure rather than only private transfers. It proposes a conceptual dual-token architecture linking blockchain settlement with MiCA-and UAE-oriented safeguards, proof-of-reserves, Travel Rule compliance, transaction monitoring and circuit breakers. The framework proposes a conceptual evaluation structure, organized around governance quality, compliance coverage, settlement efficiency and user protection, to guide future empirical testing rather than reporting results from applied testing here.
+AD  - Amer Univ Middle East, Egaila, KuwaitAD  - Lebanese Univ, Beirut, LebanonAD  - Mutah Univ, Al Karak, JordanC3  - American University of the Middle EastC3  - Lebanese UniversityC3  - Mutah UniversityPU  - EMERALD GROUP PUBLISHING LTD
+PI  - Leeds
+PA  - Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE, ENGLAND
+SN  - 2398-5038
+SN  - 2398-5046
+J9  - DIGIT POLICY REGUL G
+JI  - Digit. Policy Regul. Gov.
+DA  - 2026 OCT 8
+PY  - 2026
+DO  - 10.1108/DPRG-04-2026-0248
+C6  - OCT 2026
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001896693200001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  57
+ER  -
+
+TY  - CPAPER
+AU  - Joshi, T
+AU  - Wang, HG
+A1  - IEEE
+TI  - Hierarchical Graph Representation for Multi-Chain Blockchain Routing
+T2  - 2026 INTERNATIONAL CONFERENCE ON COMPUTING, NETWORKING AND COMMUNICATIONS, ICNC
+LA  - English
+CP  - 2026 International Conference on Computing Networking and Communications-ICNC-Annual
+KW  - Decentralized Finance (DeFi)
+KW  - Crosschain Routing
+KW  - Graph Theory
+KW  - AND/OR Graphs
+KW  - Multi-layer Networks
+KW  - Pathfinding
+KW  - Liquidity Networks
+KW  - Blockchain Analytics
+KW  - ALGORITHM
+AB  - Existing blockchain graph models treat assets and contracts as flat networks, thereby missing hierarchical and logical dependencies among tokenized entities. We propose a hierarchical floor-and-building representation for multi-chain ecosystems, modeling inter-asset dependencies as a bounded-depth AND/OR graph. The associated pathfinding is formulated as an NP-hard optimization problem; in the general case, it is tackled using a hybrid approach that combines Dijkstra-style greedy search with recursive dependency reconstruction. This structure enables scalable routing and reasoning across chains with improved locality and tractability. Experiments on large multi-chain datasets show sub-linear growth in runtime and substantial reduction in search space compared with flat-graph Dijkstra baselines. Experiments on 63,412 tokens, 191,085 edges, and 11,726 bridges, show an 8x runtime reduction and 5% deviation from optimal solutions.
+AD  - Yeshiva Univ, Katz Sch Hlth & Sci, New York, NY 10033 USAAD  - Yeshiva Univ, Dept Grad Comp Sci & Engn, New York, NY 10033 USAC3  - Yeshiva UniversityC3  - Yeshiva UniversityPU  - IEEE
+PI  - NEW YORK
+PA  - 345 E 47TH ST, NEW YORK, NY 10017 USA
+SN  - 2325-2626
+SN  - 979-8-3315-7111-5
+SN  - 979-8-3315-7112-2
+J9  - INT CONF COMPUT NETW
+PY  - 2026
+DO  - 10.1109/ICNC68183.2026.11416872
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:001807851200016
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  27
+ER  -
+
+TY  - CPAPER
+AU  - Choi, JH
+AU  - Jeong, IR
+AU  - Noh, G
+AU  - Chun, JY
+A1  - ACM
+TI  - zkA3: Zero-Knowledge Address Abstraction with Auditability for Cross-Chain Identity Management
+T2  - 41ST ANNUAL ACM SYMPOSIUM ON APPLIED COMPUTING, SAC 2026
+LA  - English
+CP  - 41st Symposium on Applied Computing-SAC
+KW  - Zero-Knowledge Proofs
+KW  - Cross-Chain Identity Management
+KW  - Privacy-Preserving Authentication
+KW  - Blockchain Auditability
+AB  - Regulatory frameworks like MiCA mandate KYC and auditability for stablecoins, but existing solutions fail to simultaneously achieve privacy, compliance, and cross-chain compatibility. We propose zkA3 (Zero-Knowledge Address Abstraction with Auditability), enabling users to generate pseudonymous identifiers from web2 certificates with unlinkability guarantees while incorporating encrypted audit tokens for authorized identity tracing. We formally prove five security properties: pseudonymity, unlinkability, zeroknowledge authentication, auditability, and cross-chain consistency. Our implementation achieves 29.8ms proof generation with 9,917 constraints, demonstrating practical feasibility. zkA3 is the first scheme simultaneously supporting privacy-preserving cross-chain stablecoin operations and regulatory compliance.
+AD  - Korea Univ, Sch Cybersecur, Seoul, South KoreaAD  - Seoul Cyber Univ, Seoul, South KoreaC3  - Korea UniversityFU  - Institute of Information and Communications Technology Planning and Evaluation (IITP) - Korea Government (MSIT) [RS-2024-00460321]; Korea University Grant
+FX  - This work was supported in part by the Institute of Information and Communications Technology Planning and Evaluation (IITP) Grant funded by the Korea Government (MSIT), Development of Digital Asset Transaction Tracking Technology to Prevent Malicious Financial Conduct in the Digital Asset Market under Grant RS-2024-00460321, and in part by the Korea University Grant.
+PU  - ASSOC COMPUTING MACHINERY
+PI  - NEW YORK
+PA  - 1601 Broadway, 10th Floor, NEW YORK, NY, UNITED STATES
+SN  - 979-8-4007-2294-3
+PY  - 2026
+SP  - 509
+EP  - 511
+DO  - 10.1145/3748522.3779752
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:001896862900072
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  14
+ER  -
+
+TY  - JOUR
+AU  - Zhao, XF
+AU  - Ding, JQ
+AU  - Su, YQ
+AU  - Wang, H
+AU  - Guo, FL
+AU  - Zhang, QG
+AU  - Mu, MY
+TI  - Scalable & secure real-world asset tokenization using ethereum staking & layer-2 solutions
+T2  - PEER-TO-PEER NETWORKING AND APPLICATIONS
+LA  - English
+KW  - Real-world asset tokenization
+KW  - Blockchain
+KW  - Ethereum
+KW  - Layer-2 scaling
+KW  - Optimistic rollups
+KW  - Staking
+KW  - Decentralized governance
+KW  - DAO
+KW  - Oracle
+KW  - Security
+KW  - Smart contracts
+KW  - BLOCKCHAIN
+KW  - CHALLENGES
+AB  - Real-world asset (RWA) tokenization holds immense promise for revolutionizing financial markets, but existing solutions face a critical bottleneck: the simultaneous need for scalability, security, and decentralized governance. Many platforms prioritize one or two of these, often at the expense of the others. Scalability and security challenges hinder its widespread adoption. This paper proposes a novel framework leveraging Ethereum staking and Layer-2 scaling solutions to address these limitations. Our framework utilizes a hybrid token standard (ERC-20/ERC-721) for representing diverse asset classes and incorporates a robust due diligence process. Uniquely, ETH staking is integrated to incentivize validators and secure the Layer-2 network, which employs Optimistic Rollups for enhanced transaction throughput and reduced costs. A decentralized oracle network provides secure real-world data feeds, while a Decentralized Autonomous Organization (DAO) governs the platform. The parameters of core system such as reward mechanism, slashing and oracle are determined by DAO. The framework acknowledges and addresses the complex and evolving regulatory landscape surrounding RWA tokenization, including considerations related to asset classification, KYC/AML compliance, and jurisdictional variations. A comprehensive security analysis identifies and mitigates potential vulnerabilities, focusing on smart contract security, oracle manipulation, and Layer-2 attacks. A case study demonstrates the practical application of the framework for metering electricity consumption in appliances. Experimental results, based on a simulated blockchain environment, validate the framework's feasibility and efficiency, achieving significant improvements in transaction throughput and gas cost reductions compared to traditional Layer-1 solutions. These results demonstrate the potential of the framework to address the key challenges of RWA tokenization. We discuss the framework's advantages and limitations, highlighting its novel combination of staking for Layer-2 security and a DAO-governed approach, and analyze its potential to democratize access to RWAs, enhance liquidity, and streamline asset management processes. Future research directions include exploring alternative Layer-2 solutions, enhancing security measures, and investigating interoperability with other blockchain platforms.
+AD  - Lanzhou Petrochem Univ Vocat Technol, Sch Informat Engn, 1 Shandan St, Lanzhou 730060, Gansu, Peoples R ChinaAD  - Lanzhou Jiaotong Univ, Sch Automat, 88 Anning West Rd, Lanzhou 730070, Gansu, Peoples R ChinaAD  - Gansu Prov Meteorol Serv Ctr, Publ Informat Off, 2070 Donggang East Rd, Lanzhou 730030, Gansu, Peoples R ChinaAD  - State Grid Gansu Elect Power Co, Digital Business Div, 629 Xijin East Rd, Lanzhou 730050, Gansu, Peoples R ChinaC3  - Lanzhou Petrochemical University of Vocational TechnologyC3  - Lanzhou Jiaotong UniversityC3  - State Grid Corporation of ChinaPU  - SPRINGER
+PI  - NEW YORK
+PA  - ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+SN  - 1936-6442
+SN  - 1936-6450
+J9  - PEER PEER NETW APPL
+JI  - Peer Peer Netw. Appl.
+DA  - JUL 25
+PY  - 2025
+VL  - 18
+IS  - 5
+C7  - 254
+DO  - 10.1007/s12083-025-02032-6
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:001536195500001
+N1  - Times Cited in Web of Science Core Collection:  3
+Total Times Cited:  4
+Cited Reference Count:  47
+ER  -
+
+TY  - CPAPER
+AU  - Lee, J
+AU  - Kim, WW
+AU  - Suh, BW
+AU  - Kim, J
+AU  - Shin, Y
+A1  - IEEE
+TI  - Unveiling the Behavioral Pattern of Cryptocurrency Exchange Services based on Transaction Analysis
+T2  - 2025 7TH INTERNATIONAL CONFERENCE ON BLOCKCHAIN COMPUTING AND APPLICATIONS, BCCA
+LA  - English
+CP  - 7th International Conference on Blockchain Computing and Applications-BCCA-Annual
+KW  - blockchain
+KW  - cryptocurrency
+KW  - transaction analysis
+KW  - pattern analysis
+KW  - wallet addresses
+AB  - The anonymity of blockchain has increased the volume of cryptocurrencies for illicit activities such as darknet markets, ransomware, and illegal fundraising. The proportion of stablecoins and altcoins of illicit cryptocurrency is steadily increasing beyond Bitcoin and Ethereum, surpassing a half of total since 2022. Centralized exchanges, which play a crucial role in cashing out illicit funds, operate under Know-YourCustomer(KYC) regulations, making their wallet address a key to track and mitigate cybercrimes. Existing researches largely focused on classification or clustering of personal wallets, or distinguishing between service categories, often utilizing machine learning methods that are resource-intensive and less adaptable for various cryptocurrencies. This paper addresses the gap in deanonymizing centralized exchange wallet addresses for various cryptocurrencies. We analyzed behavioral patterns of cryptocurrency exchanges for processing deposits and withdrawals across the top 10 exchanges by trading volume and 8 major stablecoins or altcoins. Also, we propose three transaction features that distinguish the behavioral patterns of different exchanges. Finally, we evaluated the feasibility of a classification framework with statistical analysis of those transaction features.
+AD  - FairSquareLab Co, Seoul, South KoreaAD  - Korea Internet & Secur Agcy, Naju, South KoreaFU  - Korea Internet & Security Agency (KISA) - government of the Republic of Korea
+FX  - This research was supported by the Korea Internet & Security Agency (KISA) as part of a national research project funded by the government of the Republic of Korea.
+PU  - IEEE
+PI  - NEW YORK
+PA  - 345 E 47TH ST, NEW YORK, NY 10017 USA
+SN  - 979-8-3315-0296-6
+SN  - 979-8-3315-0297-3
+PY  - 2025
+SP  - 68
+EP  - 75
+DO  - 10.1109/BCCA66705.2025.11229498
+WE  - Conference Proceedings Citation Index - Science (CPCI-S)AN  - WOS:001837939500010
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  34
+ER  -
+
+TY  - JOUR
+AU  - Chung, KS
+TI  - Designing a CBDC to Empower the Oppressed
+T2  - ASIAN JOURNAL OF LAW AND ECONOMICS
+LA  - English
+KW  - CBDC
+KW  - AML loopholes
+KW  - autocracy
+KW  - cryptocurrencies
+KW  - stablecoins
+KW  - payment systems
+AB  - Even if a CBDC issued by an advanced economy adds little to that economy's domestic financial and payment system, it can be of great value to non-domestic users, especially to the oppressed people living in autocracies. Designing a CBDC for these oppressed people requires new thinking. In particular, AML loopholes need to be created deliberately. They need to be small enough so that criminals cannot exploit, yet big enough for the oppressed people to use the system anonymously. This article explains how this can be done.
+AD  - HKBU, Ctr Business Analyt & Digital Econ, Hong Kong, Peoples R ChinaPU  - WALTER DE GRUYTER GMBH
+PI  - BERLIN
+PA  - GENTHINER STRASSE 13, D-10785 BERLIN, GERMANY
+SN  - 2194-6086
+SN  - 2154-4611
+J9  - ASIAN J LAW ECON
+JI  - Asian J. Law Econ.
+DA  - OCT 2
+PY  - 2025
+VL  - 16
+IS  - 2
+SP  - 193
+EP  - 205
+DO  - 10.1515/ajle-2024-2001
+C6  - AUG 2025
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001551768900001
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  14
+ER  -
+
+TY  - JOUR
+AU  - Ebrahimi, E
+AU  - Hoang, AT
+AU  - Kaaser, D
+AU  - Sober, M
+AU  - Tirado, JM
+AU  - Schulte, S
+TI  - zkPACT: A zero-knowledge private cross-chain token transfer framework utilizing decentralized oracle networks
+T2  - INFORMATION SYSTEMS
+LA  - English
+KW  - Blockchain interoperability
+KW  - Decentralized oracles
+KW  - Cross-chain token transfers
+KW  - Privacy-preserving protocols
+KW  - Zero-knowledge proofs
+KW  - Blockchain-based information systems
+AB  - Despite the growing adoption of blockchains, their isolated architectures hinder seamless cross-chain communication, challenging applications that rely on integrated blockchain infrastructures, notably Blockchain-based Information Systems (BISs). Achieving interoperability while preserving privacy and regulatory compliance remains a core challenge, particularly when separate organizations operate different blockchain platforms and tokenized value must move across them without exposing transaction links that may reveal business relationships or payment behavior. Existing interoperability solutions often incur high computational overhead and rely on protocol-specific assumptions, limiting their applicability across heterogeneous blockchains. We introduce zkPACT, a privacy-preserving framework for compliant cross-chain token transfers across heterogeneous blockchains. Our framework combines Zero-Knowledge Proofs (ZKPs), oracle networks, and off-chain batching to support scalable transfers. It employs a coordinated oracle model in which validators process cross-chain burn events, while a rotating aggregator updates the shared off-chain Merkle tree after reaching consensus, enabling private and efficient token claims. To improve scalability and reduce gas costs, zkPACT batches claim requests off-chain and then submits a single succinct proof to the smart contract. To ensure validator accountability, the framework enforces an incentive mechanism and dynamic slashing. We also integrate a Know Your Customer (KYC) mechanism that enables users to demonstrate compliance without revealing sensitive data, preserving privacy and accountability in the event of abuse. We present a proof-of-concept implementation of zkPACT that achieves up to 95% lower gas costs and up to 94% lower off-chain memory usage than a non-batching approach, demonstrating its suitability for private, scalable cross-chain token transfers.
+AD  - TU Hamburg, Inst Data Engn, Christian Doppler Lab Blockchain Technol Internet, Hamburg, GermanyAD  - Bitpanda GmbH, Vienna, AustriaAD  - TU Berlin, Christian Doppler Lab Blockchain Technol Internet, Berlin, GermanyC3  - Hamburg University of TechnologyC3  - Technical University of BerlinFU  - Austrian Federal Ministry of Economy, Energy and Tourism; Christian Doppler Research Association; National Foundation for Research, Technology, and Development
+FX  - The financial support by the Austrian Federal Ministry of Economy, Energy and Tourism, the National Foundation for Research, Technology, and Development and the Christian Doppler Research Association is gratefully acknowledged.
+PU  - PERGAMON-ELSEVIER SCIENCE LTD
+PI  - OXFORD
+PA  - THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, ENGLAND
+SN  - 0306-4379
+SN  - 1873-6076
+J9  - INFORM SYST
+JI  - Inf. Syst.
+DA  - OCT-NOV
+PY  - 2026
+VL  - 141
+C7  - 102764
+DO  - 10.1016/j.is.2026.102764
+WE  - Science Citation Index Expanded (SCI-EXPANDED)AN  - WOS:001799992800001
+N1  - Times Cited in Web of Science Core Collection:  1
+Total Times Cited:  1
+Cited Reference Count:  56
+ER  -
+
+TY  - JOUR
+AU  - Wittlin, J
+AU  - Ossowska, A
+TI  - Equity token issuance platforms in European Union financial law: regulatory classification, intermediation and compliance
+T2  - INFORMATION & COMMUNICATIONS TECHNOLOGY LAW
+LA  - English
+KW  - Tokenization
+KW  - Security Tokens
+KW  - blockchain
+KW  - digital assets
+AB  - This article examines the legal and regulatory challenges faced by platforms facilitating the primary issuance of tokenized equity in the European Union. Adopting an intermediary-centric perspective, it analyses how platform-based issuance models interact with existing EU financial law frameworks. The article argues that the regulatory classification of issuance platforms is determined primarily by the functional substance of platform activity rather than by the technological features of tokenization, rendering regulatory structuring a strategic design choice with significant compliance implications. It further demonstrates that, while EU law provides a formally comprehensive regulatory framework, persistent uncertainties remain concerning prospectus liability, the interaction with national company law, AML/CTF obligations, and cross-border operations. These doctrinal findings are supported by a quantitative analysis of security token issuance platforms, revealing market concentration, declining platform formation, and limited uptake of innovation-oriented regimes. The article also identifies factors enabling scalable, pan-European platform-mediated equity token issuance.
+AD  - Kozminski Univ, Business Law & Risk Management Unit, Warsaw, PolandAD  - Univ Silesia Katowice, Fac Law, Katowice, PolandC3  - Kozminski UniversityC3  - University of Silesia in KatowicePU  - ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI  - ABINGDON
+PA  - 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN  - 1360-0834
+SN  - 1469-8404
+J9  - INF COMMUN TECHNOL L
+JI  - Inf. Commun. Technol. Law
+DA  - 2026 MAY 23
+PY  - 2026
+DO  - 10.1080/13600834.2026.2674463
+C6  - MAY 2026
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001772586100001
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  1
+Cited Reference Count:  30
+ER  -
+
+TY  - JOUR
+AU  - Tsai, TT
+AU  - Tsai, SE
+TI  - Stablecoins as criminal infrastructure: governance fragmentation, illicit finance, and state capacity in the Indo-Pacific
+T2  - JOURNAL OF BANKING REGULATION
+LA  - English
+KW  - Stablecoins
+KW  - Criminal infrastructure
+KW  - Governance fragmentation
+KW  - Illicit finance
+KW  - State capacity
+KW  - Banking supervision
+AB  - The rapid expansion of stablecoins has reshaped cross-border value transfer by enhancing transactional speed, liquidity, and accessibility while raising concerns about illicit financial flows. This article conceptualizes stablecoins as potential criminal infrastructure under fragmented global financial governance, but it clarifies that the relevant risks are not identical to those of generic digital value transfer. The stablecoin-specific mechanism lies in the interaction of three features: relative price stability that supports unit-of-account and settlement functions; issuer and redemption governance that create selective points of control; and hybrid centralized-decentralized circulation that allows value to move across platforms, wallets, and jurisdictions.Drawing on socio-legal and institutional analysis, the article examines how divergent regulatory approaches, uneven supervisory capacity, and cross-border enforcement delays constrain the operation of existing AML/CFT frameworks. It makes two contributions. Analytically, it explains how stablecoins may acquire infrastructural significance when embedded in illicit financial systems under conditions of regulatory fragmentation. Operationally, it translates this argument into a bank-facing supervisory framework focused on bank-VASP interfaces, FX and cross-border settlement channels, freeze/recall workflows, prudential exposure mapping, and displacement metrics. The article contributes to debates on banking regulation by showing how fragmented governance can enable stablecoin-related risks to persist even when individual firms appear formally compliant.
+AD  - Natl Def Univ, Fu Hsing Kang Coll, Dept Polit Sci, Taoyuan, TaiwanAD  - Chang Jung Christian Univ, Dept Comp Sci & Informat Engn, Tainan, TaiwanC3  - National Defense University - TaiwanC3  - Chang Jung Christian UniversityFU  - Ching Lung Agricultural Technology Co., Ltd., Taiwan; Shou-En Investment Co., Ltd., Taiwan
+FX  - This research was supported by Shou-En Investment Co., Ltd., and Ching Lung Agricultural Technology Co., Ltd., Taiwan. No grant numbers were assigned.
+PU  - PALGRAVE MACMILLAN LTD
+PI  - BASINGSTOKE
+PA  - BRUNEL RD BLDG, HOUNDMILLS, BASINGSTOKE RG21 6XS, HANTS, ENGLAND
+SN  - 1745-6452
+SN  - 1750-2071
+J9  - J BANK REGUL
+JI  - J. Bank Regul.
+DA  - JUL 27
+PY  - 2026
+VL  - 27
+IS  - 3
+C7  - 46
+DO  - 10.1057/s41261-026-00348-8
+C6  - JUL 2026
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001834128400003
+N1  - Times Cited in Web of Science Core Collection:  0
+Total Times Cited:  0
+Cited Reference Count:  31
+ER  -
+
+TY  - JOUR
+AU  - Kochergin, D
+AU  - Andryushin, S
+AU  - Sheshukova, E
+TI  - The virtual currency market and monetary policy: Financial risk, regulations, and target mandates
+T2  - TERRA ECONOMICUS
+LA  - English
+KW  - monetary policy
+KW  - regulation
+KW  - virtual currencies
+KW  - cryptocurrency
+KW  - stablecoin
+KW  - financial stability
+KW  - financial risk
+KW  - price stability
+KW  - central bank
+KW  - LEVERAGE
+AB  - The article deals with the challenges for the virtual currencies market. Our goals are to classify virtual currencies, identify the regulatory issues, and outline a scenario adjustment for central banks to ensure price stability and financial stability through monetary policy. The main point is that, given the dynamics of virtual currencies, the need for their regulation grows, with a special focus on financial risk implied by the inherent characteristics of traditional cryptocurrencies and stablecoins. We analyze specific financial risks related to the circulation of virtual currencies, including: the risk of financing terrorism, illegal activities and money laundering; the risk of tax evasion; the risk of violation of price, financial stability and monetary sovereignty; the risk of reducing the social welfare and consumer protection. Risk regulations are: virtual currency licensing laws; taxation requirements and AML/CTF compliance; capital adequacy requirements and asset requirements, liquidity coverage ratio, and leverage ratio; information disclosure standards for financial organizations that have private digital currencies on their balance sheets; reserve requirements, etc. The authors suggest that central banks' adjustment in favor of price stability and financial stability are expected to be subject to the Basel III standards and responsive to the specificities of modern financial technologies for digital currencies. The supervisory role of central banks over financial service providers is supposed to rely on the principle that the same financial activity is characterized by the same financial risk and provides for a similar approach to regulation.
+AD  - RAS, Inst Econ, Moscow, RussiaC3  - Russian Academy of SciencesC3  - Institute of Economics, Russian Academy of SciencesPU  - SOUTHERN FEDERAL UNIV
+PI  - ROSTOV-ON-DON
+PA  - OF 211, GORGOKO ST, 88, ROSTOV-ON-DON, 344002, RUSSIA
+SN  - 2073-6606
+J9  - TERRA ECON
+JI  - Terra Econ.
+PY  - 2024
+VL  - 22
+IS  - 3
+SP  - 34
+EP  - 57
+DO  - 10.18522/2073-6606-2024-22-3-34-57
+WE  - Emerging Sources Citation Index (ESCI)AN  - WOS:001325045500003
+N1  - Times Cited in Web of Science Core Collection:  3
+Total Times Cited:  4
+Cited Reference Count:  53
+ER  -
+
